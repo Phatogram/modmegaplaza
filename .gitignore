@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Herramientas, assets del juego y cuarentena (siempre fuera)
+herramientas/
+Tiles/
+*.pack
+*.zip
+*.exe
+*.dll
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak

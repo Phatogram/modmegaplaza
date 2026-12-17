@@ -1,0 +1,27 @@
+osm_id,origen,categoria,nombre,x,y,ancho,largo,pisos,celda,x_celda,y_celda,lote_sugerido
+way/392376986,way,otro,Luckia,456,445,96,92,,"2,2",-56,-67,elegir manualmente
+way/559577284,way,educacion,,715,495,37,65,11,"2,2",203,-17,escuela (West Point/Riverside)
+way/1374340209,way,industria,,756,497,34,56,1,"2,2",244,-15,almacen / warehouse
+way/1461948210,way,techo,,640,529,20,12,,"2,2",128,17,"techo abierto (gasolinera, cobertura de parking) -> pilares + techo"
+way/1461950416,way,otro,,514,557,20,12,1,"2,2",2,45,elegir manualmente
+way/808960413,way,otro,,726,558,9,16,2,"2,2",214,46,elegir manualmente
+way/440244414,way,otro,,593,566,76,52,,"2,2",81,54,elegir manualmente
+way/1461950415,way,otro,,516,572,26,49,10,"2,2",4,60,elegir manualmente
+way/1461950414,way,otro,,489,580,24,31,6,"2,2",-23,68,elegir manualmente
+way/440244415,way,otro,,611,610,63,48,,"2,2",99,98,elegir manualmente
+way/808964560,way,otro,,732,631,58,66,2,"2,2",220,119,elegir manualmente
+way/1461948200,way,techo,,555,665,25,43,,"2,2",43,153,"techo abierto (gasolinera, cobertura de parking) -> pilares + techo"
+way/1461948199,way,techo,,516,671,25,38,,"2,2",4,159,"techo abierto (gasolinera, cobertura de parking) -> pilares + techo"
+way/1461948198,way,techo,,496,674,25,43,,"2,2",-16,162,"techo abierto (gasolinera, cobertura de parking) -> pilares + techo"
+way/809403740,way,otro,,758,713,39,25,2,"2,2",246,201,elegir manualmente
+way/1574776116,way,educacion,,673,719,38,28,1,"2,2",161,207,escuela (West Point/Riverside)
+relation/21864181,relation,educacion,,599,735,65,48,2,"2,2",87,223,escuela (West Point/Riverside)
+way/1575087602,parte,parte,,599,735,62,28,2,"2,2",87,223,parte de un edificio mayor (MegaPlaza) -> usar como huella
+relation/21864180,relation,educacion,,530,746,65,48,2,"2,2",18,234,escuela (West Point/Riverside)
+way/1575087601,parte,parte,,530,746,62,27,2,"2,2",18,234,parte de un edificio mayor (MegaPlaza) -> usar como huella
+relation/21864178,relation,educacion,,461,757,65,48,2,"2,2",-51,245,escuela (West Point/Riverside)
+way/1575087600,parte,parte,,461,757,62,27,2,"2,2",-51,245,parte de un edificio mayor (MegaPlaza) -> usar como huella
+relation/21864182,relation,educacion,Centro Tecnológico,677,759,43,54,12,"2,2",165,247,escuela (West Point/Riverside)
+way/1574776112,parte,parte,,677,759,33,4,10,"2,2",165,247,parte de un edificio mayor (MegaPlaza) -> usar como huella
+way/1574776104,parte,parte,,678,759,37,15,11,"2,2",166,247,parte de un edificio mayor (MegaPlaza) -> usar como huella
+way/808969927,way,otro,,756,768,51,28,,"2,2",244,256,elegir manualmente

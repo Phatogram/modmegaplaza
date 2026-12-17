@@ -19,10 +19,10 @@
   <buildingsImage path="" generate="false"/>
  </TMXToBMP>
  <GenerateLots>
-  <exportdir path=""/>
-  <ZombieSpawnMap path=""/>
+  <exportdir path="lots"/>
+  <ZombieSpawnMap path="bmp/megaplaza_zombies.png"/>
   <BiomeMap path=""/>
-  <TileDefFolder path=""/>
+  <TileDefFolder path="C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions"/>
   <worldOrigin origin="0,0"/>
   <numberOfThreads count="11"/>
   <preservePlacedTrees enabled="false"/>
@@ -33,7 +33,15 @@
   <worldObjectsFile path=""/>
   <roomTonesFile path=""/>
  </LuaSettings>
+ <bmp path="bmp/megaplaza_0_0.bmp" x="0" y="0" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_1_0.bmp" x="1" y="0" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_2_0.bmp" x="2" y="0" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_0_1.bmp" x="0" y="1" width="1" height="1"/>
  <bmp path="bmp/megaplaza.bmp" x="1" y="1" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_2_1.bmp" x="2" y="1" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_0_2.bmp" x="0" y="2" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_1_2.bmp" x="1" y="2" width="1" height="1"/>
+ <bmp path="bmp/megaplaza_2_2.bmp" x="2" y="2" width="1" height="1"/>
  <propertyenum name="Direction" choices="N,S,W,E" multi="false"/>
  <propertyenum name="Professions" choices="burglar,burgerflipper,carpenter,chef,constructionworker,doctor,electrician,engineer,farmer,fireofficer,fisherman,fitnessInstructor,lumberjack,mechanics,metalworker,nurse,parkranger,policeofficer,rancher,repairman,securityguard,smither,tailor,unemployed,veteran" multi="true"/>
  <propertyenum name="Pose" choices="pose01,pose02,pose03" multi="false"/>
@@ -219,5 +227,364 @@
  <objectgroup name="BuildingName" color="#ea3680" defaulttype="BuildingName"/>
  <objectgroup name="NoGas" color="#f08650" defaulttype="NoGas"/>
  <objectgroup name="Region" color="#75163f" defaulttype="Region"/>
- <cell x="1" y="1" map="tmxexport/megaplaza_1_1.tmx"/>
+ <cell x="0" y="0" map="tmxexport/megaplaza_0_0.tmx">
+  <lot x="190" y="210" level="0" width="34" height="32" map="edificios/way_435193425.tbx"/>
+  <lot x="187" y="179" level="0" width="30" height="10" map="edificios/way_435193427.tbx"/>
+  <lot x="70" y="152" level="0" width="23" height="13" map="edificios/way_435209660.tbx"/>
+  <lot x="59" y="123" level="0" width="30" height="22" map="edificios/way_435209661.tbx"/>
+  <lot x="73" y="93" level="0" width="9" height="10" map="edificios/way_435209662.tbx"/>
+  <lot x="41" y="16" level="0" width="31" height="15" map="edificios/way_438893623.tbx"/>
+  <lot x="78" y="235" level="0" width="13" height="12" map="edificios/way_440251113.tbx"/>
+  <lot x="220" y="192" level="0" width="24" height="12" map="edificios/way_440251114.tbx"/>
+  <lot x="76" y="182" level="0" width="21" height="10" map="edificios/way_440251116.tbx"/>
+  <lot x="90" y="222" level="0" width="9" height="12" map="edificios/way_440251118.tbx"/>
+  <lot x="16" y="229" level="0" width="12" height="10" map="edificios/way_440251119.tbx"/>
+  <lot x="22" y="249" level="0" width="10" height="20" map="edificios/way_440251122.tbx"/>
+  <lot x="44" y="222" level="0" width="11" height="12" map="edificios/way_440255137.tbx"/>
+  <lot x="61" y="217" level="0" width="14" height="13" map="edificios/way_440255138.tbx"/>
+  <lot x="1" y="237" level="0" width="7" height="11" map="edificios/way_440255153.tbx"/>
+  <lot x="171" y="68" level="0" width="19" height="23" map="edificios/way_458784104.tbx"/>
+  <lot x="208" y="98" level="0" width="28" height="26" map="edificios/way_458784105.tbx"/>
+  <lot x="251" y="61" level="0" width="11" height="26" map="edificios/way_621824583.tbx"/>
+  <lot x="244" y="88" level="0" width="11" height="22" map="edificios/way_621824594.tbx"/>
+  <lot x="48" y="45" level="0" width="25" height="16" map="edificios/way_633485474.tbx"/>
+  <lot x="19" y="73" level="0" width="7" height="8" map="edificios/way_633485475.tbx"/>
+  <lot x="13" y="50" level="0" width="31" height="15" map="edificios/way_633485476.tbx"/>
+  <lot x="58" y="71" level="0" width="21" height="13" map="edificios/way_633485477.tbx"/>
+  <lot x="0" y="96" level="0" width="5" height="10" map="edificios/way_633485478.tbx"/>
+  <lot x="3" y="151" level="0" width="14" height="10" map="edificios/way_633485479.tbx"/>
+  <lot x="20" y="91" level="0" width="23" height="9" map="edificios/way_633485480.tbx"/>
+  <lot x="36" y="185" level="0" width="27" height="10" map="edificios/way_633485482.tbx"/>
+  <lot x="33" y="166" level="0" width="17" height="11" map="edificios/way_633485483.tbx"/>
+  <lot x="42" y="195" level="0" width="30" height="14" map="edificios/way_633485484.tbx"/>
+  <lot x="32" y="137" level="0" width="22" height="13" map="edificios/way_633485485.tbx"/>
+  <lot x="0" y="135" level="0" width="14" height="9" map="edificios/way_633485486.tbx"/>
+  <lot x="1" y="201" level="0" width="21" height="18" map="edificios/way_633485487.tbx"/>
+  <lot x="25" y="108" level="0" width="18" height="13" map="edificios/way_633485488.tbx"/>
+  <lot x="7" y="0" level="0" width="18" height="5" map="edificios/way_633485491.tbx"/>
+  <lot x="179" y="146" level="0" width="26" height="11" map="edificios/way_633485494.tbx"/>
+  <lot x="212" y="145" level="0" width="27" height="11" map="edificios/way_633485495.tbx"/>
+  <lot x="176" y="102" level="0" width="33" height="12" map="edificios/way_633485496.tbx"/>
+  <lot x="177" y="110" level="0" width="33" height="11" map="edificios/way_633485497.tbx"/>
+  <lot x="174" y="86" level="0" width="34" height="18" map="edificios/way_804807704.tbx"/>
+  <lot x="46" y="230" level="0" width="32" height="15" map="edificios/way_805191351.tbx"/>
+  <lot x="48" y="241" level="0" width="31" height="14" map="edificios/way_805191539.tbx"/>
+  <lot x="221" y="204" level="0" width="28" height="25" map="edificios/way_1007419630.tbx"/>
+  <lot x="226" y="230" level="0" width="24" height="7" map="edificios/way_1007419631.tbx"/>
+  <lot x="191" y="204" level="0" width="25" height="8" map="edificios/way_1007419632.tbx"/>
+  <lot x="189" y="191" level="0" width="20" height="11" map="edificios/way_1007419633.tbx"/>
+  <lot x="218" y="178" level="0" width="19" height="16" map="edificios/way_1007419634.tbx"/>
+  <lot x="186" y="169" level="0" width="54" height="12" map="edificios/way_1007419635.tbx"/>
+  <lot x="214" y="155" level="0" width="27" height="10" map="edificios/way_1007419636.tbx"/>
+  <lot x="212" y="131" level="0" width="27" height="10" map="edificios/way_1007419637.tbx"/>
+  <lot x="181" y="136" level="0" width="27" height="10" map="edificios/way_1007419638.tbx"/>
+  <lot x="212" y="62" level="0" width="17" height="17" map="edificios/way_1007419639.tbx"/>
+  <lot x="240" y="61" level="0" width="10" height="25" map="edificios/way_1007419640.tbx"/>
+  <lot x="246" y="28" level="0" width="19" height="9" map="edificios/way_1007641594.tbx"/>
+  <lot x="176" y="0" level="0" width="34" height="17" map="edificios/way_1007641596.tbx"/>
+  <lot x="242" y="0" level="0" width="22" height="30" map="edificios/way_1195940268.tbx"/>
+  <lot x="171" y="8" level="0" width="71" height="34" map="edificios/way_1212396571.tbx"/>
+  <lot x="178" y="117" level="0" width="33" height="12" map="edificios/way_1282675026.tbx"/>
+  <lot x="179" y="124" level="0" width="34" height="13" map="edificios/way_1282675027.tbx"/>
+  <lot x="187" y="65" level="0" width="18" height="23" map="edificios/way_1282675028.tbx"/>
+  <lot x="223" y="82" level="0" width="10" height="17" map="edificios/way_1282675029.tbx"/>
+  <lot x="206" y="84" level="0" width="19" height="18" map="edificios/way_1282675030.tbx"/>
+  <lot x="203" y="64" level="0" width="27" height="22" map="edificios/way_1282675031.tbx"/>
+  <lot x="175" y="99" level="0" width="15" height="7" map="edificios/way_1282675032.tbx"/>
+  <lot x="197" y="33" level="0" width="29" height="13" map="edificios/way_1007641595_techo.tbx"/>
+  <lot x="208" y="0" level="0" width="35" height="12" map="edificios/way_1320493217_techo.tbx"/>
+ </cell>
+ <cell x="1" y="0" map="tmxexport/megaplaza_1_0.tmx">
+  <lot x="220" y="247" level="0" width="81" height="116" map="edificios/way_264271105.tbx"/>
+  <lot x="107" y="232" level="0" width="90" height="40" map="edificios/way_440247251.tbx"/>
+  <lot x="105" y="192" level="0" width="19" height="27" map="edificios/way_440255141.tbx"/>
+  <lot x="8" y="182" level="0" width="10" height="21" map="edificios/way_440255142.tbx"/>
+  <lot x="88" y="165" level="0" width="25" height="25" map="edificios/way_440255143.tbx"/>
+  <lot x="88" y="0" level="0" width="22" height="16" map="edificios/way_458784106.tbx"/>
+  <lot x="23" y="0" level="0" width="28" height="32" map="edificios/way_458784111.tbx"/>
+  <lot x="4" y="0" level="0" width="24" height="34" map="edificios/way_458784112.tbx"/>
+  <lot x="125" y="122" level="0" width="30" height="27" map="edificios/way_538580099.tbx"/>
+  <lot x="194" y="229" level="0" width="27" height="34" map="edificios/way_620455950.tbx"/>
+  <lot x="1" y="250" level="0" width="21" height="6" map="edificios/way_620487121.tbx"/>
+  <lot x="11" y="59" level="0" width="11" height="25" map="edificios/way_621824584.tbx"/>
+  <lot x="43" y="51" level="0" width="11" height="25" map="edificios/way_621824585.tbx"/>
+  <lot x="68" y="48" level="0" width="10" height="23" map="edificios/way_621824586.tbx"/>
+  <lot x="98" y="43" level="0" width="11" height="26" map="edificios/way_621824587.tbx"/>
+  <lot x="123" y="39" level="0" width="10" height="26" map="edificios/way_621824588.tbx"/>
+  <lot x="146" y="35" level="0" width="11" height="25" map="edificios/way_621824589.tbx"/>
+  <lot x="150" y="61" level="0" width="10" height="26" map="edificios/way_621824590.tbx"/>
+  <lot x="117" y="67" level="0" width="11" height="25" map="edificios/way_621824591.tbx"/>
+  <lot x="55" y="73" level="0" width="12" height="25" map="edificios/way_621824592.tbx"/>
+  <lot x="6" y="85" level="0" width="11" height="22" map="edificios/way_621824593.tbx"/>
+  <lot x="149" y="100" level="0" width="11" height="25" map="edificios/way_621824596.tbx"/>
+  <lot x="176" y="95" level="0" width="10" height="25" map="edificios/way_621824597.tbx"/>
+  <lot x="219" y="87" level="0" width="11" height="25" map="edificios/way_621824598.tbx"/>
+  <lot x="199" y="116" level="0" width="10" height="25" map="edificios/way_621824599.tbx"/>
+  <lot x="98" y="129" level="0" width="11" height="25" map="edificios/way_621824600.tbx"/>
+  <lot x="233" y="109" level="0" width="11" height="25" map="edificios/way_621824602.tbx"/>
+  <lot x="32" y="80" level="0" width="11" height="20" map="edificios/way_633485498.tbx"/>
+  <lot x="70" y="107" level="0" width="11" height="24" map="edificios/way_805157407.tbx"/>
+  <lot x="71" y="70" level="0" width="12" height="24" map="edificios/way_805160865.tbx"/>
+  <lot x="118" y="100" level="0" width="11" height="24" map="edificios/way_805161203.tbx"/>
+  <lot x="10" y="210" level="0" width="11" height="23" map="edificios/way_1007414240.tbx"/>
+  <lot x="24" y="207" level="0" width="11" height="23" map="edificios/way_1007414241.tbx"/>
+  <lot x="34" y="206" level="0" width="11" height="23" map="edificios/way_1007414242.tbx"/>
+  <lot x="46" y="203" level="0" width="11" height="23" map="edificios/way_1007414243.tbx"/>
+  <lot x="24" y="181" level="0" width="20" height="20" map="edificios/way_1007414244.tbx"/>
+  <lot x="56" y="175" level="0" width="13" height="23" map="edificios/way_1007414245.tbx"/>
+  <lot x="69" y="173" level="0" width="13" height="23" map="edificios/way_1007414246.tbx"/>
+  <lot x="116" y="164" level="0" width="14" height="23" map="edificios/way_1007414247.tbx"/>
+  <lot x="129" y="162" level="0" width="13" height="23" map="edificios/way_1007414248.tbx"/>
+  <lot x="125" y="190" level="0" width="20" height="25" map="edificios/way_1007414249.tbx"/>
+  <lot x="79" y="206" level="0" width="9" height="15" map="edificios/way_1007414250.tbx"/>
+  <lot x="200" y="151" level="0" width="14" height="23" map="edificios/way_1007414251.tbx"/>
+  <lot x="207" y="178" level="0" width="14" height="23" map="edificios/way_1007414252.tbx"/>
+  <lot x="218" y="176" level="0" width="13" height="22" map="edificios/way_1007414253.tbx"/>
+  <lot x="234" y="147" level="0" width="11" height="25" map="edificios/way_1007414256.tbx"/>
+  <lot x="216" y="148" level="0" width="17" height="26" map="edificios/way_1007414257.tbx"/>
+  <lot x="240" y="85" level="0" width="11" height="21" map="edificios/way_1007414258.tbx"/>
+  <lot x="75" y="139" level="0" width="7" height="20" map="edificios/way_1007419641.tbx"/>
+  <lot x="66" y="140" level="0" width="7" height="20" map="edificios/way_1007419642.tbx"/>
+  <lot x="90" y="110" level="0" width="7" height="20" map="edificios/way_1007419643.tbx"/>
+  <lot x="104" y="106" level="0" width="7" height="20" map="edificios/way_1007419644.tbx"/>
+  <lot x="179" y="122" level="0" width="7" height="20" map="edificios/way_1007419645.tbx"/>
+  <lot x="185" y="96" level="0" width="7" height="20" map="edificios/way_1007419646.tbx"/>
+  <lot x="200" y="92" level="0" width="7" height="20" map="edificios/way_1007419647.tbx"/>
+  <lot x="251" y="108" level="0" width="11" height="25" map="edificios/way_1007419649.tbx"/>
+  <lot x="209" y="53" level="0" width="10" height="26" map="edificios/way_1007419650.tbx"/>
+  <lot x="189" y="56" level="0" width="10" height="25" map="edificios/way_1007419651.tbx"/>
+  <lot x="185" y="29" level="0" width="20" height="27" map="edificios/way_1007419652.tbx"/>
+  <lot x="170" y="60" level="0" width="11" height="26" map="edificios/way_1007419653.tbx"/>
+  <lot x="98" y="73" level="0" width="16" height="20" map="edificios/way_1007641577.tbx"/>
+  <lot x="50" y="0" level="0" width="21" height="30" map="edificios/way_1007641578.tbx"/>
+  <lot x="189" y="0" level="0" width="22" height="8" map="edificios/way_1007641581.tbx"/>
+  <lot x="248" y="172" level="0" width="11" height="24" map="edificios/way_1007641588.tbx"/>
+  <lot x="90" y="132" level="0" width="10" height="25" map="edificios/way_1007641589.tbx"/>
+  <lot x="115" y="128" level="0" width="10" height="25" map="edificios/way_1007641590.tbx"/>
+  <lot x="156" y="125" level="0" width="15" height="10" map="edificios/way_1007641591.tbx"/>
+  <lot x="136" y="67" level="0" width="7" height="15" map="edificios/way_1007641592.tbx"/>
+  <lot x="25" y="56" level="0" width="10" height="23" map="edificios/way_1007641593.tbx"/>
+  <lot x="216" y="0" level="0" width="14" height="6" map="edificios/way_1211982174.tbx"/>
+  <lot x="91" y="12" level="0" width="35" height="13" map="edificios/way_1212155052.tbx"/>
+  <lot x="84" y="8" level="0" width="8" height="17" map="edificios/way_1212155055.tbx"/>
+  <lot x="82" y="0" level="0" width="7" height="8" map="edificios/way_1212155056.tbx"/>
+  <lot x="69" y="10" level="0" width="14" height="18" map="edificios/way_1212155057.tbx"/>
+  <lot x="141" y="0" level="0" width="30" height="17" map="edificios/way_621817977_techo.tbx"/>
+  <lot x="129" y="0" level="0" width="11" height="19" map="edificios/way_1211982186_techo.tbx"/>
+ </cell>
+ <cell x="2" y="0" map="tmxexport/megaplaza_2_0.tmx">
+  <lot x="29" y="249" level="0" width="49" height="81" map="edificios/way_394967464.tbx"/>
+  <lot x="25" y="212" level="0" width="42" height="42" map="edificios/way_440239799.tbx"/>
+  <lot x="69" y="249" level="0" width="46" height="76" map="edificios/way_440239800.tbx"/>
+  <lot x="165" y="249" level="0" width="91" height="80" map="edificios/way_620428242.tbx"/>
+  <lot x="5" y="107" level="0" width="11" height="25" map="edificios/way_621824601.tbx"/>
+  <lot x="21" y="139" level="0" width="15" height="24" map="edificios/way_621824603.tbx"/>
+  <lot x="2" y="171" level="0" width="11" height="25" map="edificios/way_621824604.tbx"/>
+  <lot x="51" y="130" level="0" width="26" height="11" map="edificios/way_621824605.tbx"/>
+  <lot x="57" y="174" level="0" width="25" height="11" map="edificios/way_621824606.tbx"/>
+  <lot x="45" y="91" level="0" width="26" height="11" map="edificios/way_621824607.tbx"/>
+  <lot x="82" y="156" level="0" width="26" height="11" map="edificios/way_621824608.tbx"/>
+  <lot x="143" y="118" level="0" width="93" height="46" map="edificios/way_621824611.tbx"/>
+  <lot x="127" y="0" level="0" width="27" height="5" map="edificios/way_621824614.tbx"/>
+  <lot x="61" y="9" level="0" width="28" height="19" map="edificios/way_621824615.tbx"/>
+  <lot x="161" y="178" level="0" width="32" height="16" map="edificios/way_688536345.tbx"/>
+  <lot x="191" y="170" level="0" width="34" height="19" map="edificios/way_688536346.tbx"/>
+  <lot x="219" y="149" level="0" width="22" height="34" map="edificios/way_688536347.tbx"/>
+  <lot x="161" y="156" level="0" width="38" height="19" map="edificios/way_688536348.tbx"/>
+  <lot x="156" y="215" level="0" width="48" height="30" map="edificios/way_810562586.tbx"/>
+  <lot x="152" y="189" level="0" width="45" height="32" map="edificios/way_810562587.tbx"/>
+  <lot x="196" y="185" level="0" width="29" height="53" map="edificios/way_810562589.tbx"/>
+  <lot x="247" y="215" level="0" width="9" height="12" map="edificios/way_810563407.tbx"/>
+  <lot x="17" y="169" level="0" width="14" height="22" map="edificios/way_1007414254.tbx"/>
+  <lot x="2" y="143" level="0" width="10" height="25" map="edificios/way_1007414255.tbx"/>
+  <lot x="42" y="69" level="0" width="25" height="11" map="edificios/way_1007414259.tbx"/>
+  <lot x="82" y="145" level="0" width="26" height="11" map="edificios/way_1007414260.tbx"/>
+  <lot x="79" y="105" level="0" width="21" height="23" map="edificios/way_1007414261.tbx"/>
+  <lot x="77" y="65" level="0" width="18" height="8" map="edificios/way_1007414262.tbx"/>
+  <lot x="69" y="29" level="0" width="22" height="13" map="edificios/way_1007414263.tbx"/>
+  <lot x="0" y="82" level="0" width="9" height="13" map="edificios/way_1007419648.tbx"/>
+  <lot x="49" y="115" level="0" width="25" height="16" map="edificios/way_1007641576.tbx"/>
+  <lot x="36" y="29" level="0" width="22" height="11" map="edificios/way_1007641582.tbx"/>
+  <lot x="37" y="38" level="0" width="23" height="17" map="edificios/way_1007641583.tbx"/>
+  <lot x="40" y="60" level="0" width="18" height="9" map="edificios/way_1007641584.tbx"/>
+  <lot x="82" y="89" level="0" width="15" height="9" map="edificios/way_1007641585.tbx"/>
+  <lot x="49" y="144" level="0" width="12" height="7" map="edificios/way_1007641586.tbx"/>
+  <lot x="85" y="136" level="0" width="20" height="9" map="edificios/way_1007641587.tbx"/>
+  <lot x="238" y="215" level="0" width="11" height="17" map="edificios/way_1204353468.tbx"/>
+  <lot x="223" y="216" level="0" width="11" height="18" map="edificios/way_1204353469.tbx"/>
+  <lot x="138" y="99" level="0" width="9" height="26" map="edificios/way_1204353484.tbx"/>
+  <lot x="128" y="0" level="0" width="66" height="38" map="edificios/way_1208965286.tbx"/>
+  <lot x="131" y="54" level="0" width="11" height="14" map="edificios/way_1208965287.tbx"/>
+  <lot x="198" y="152" level="0" width="25" height="22" map="edificios/way_1315029270.tbx"/>
+  <lot x="143" y="81" level="0" width="86" height="48" map="edificios/way_621824612_techo.tbx"/>
+  <lot x="228" y="3" level="0" width="28" height="22" map="edificios/way_810564564_techo.tbx"/>
+  <lot x="217" y="21" level="0" width="39" height="60" map="edificios/way_810565607_techo.tbx"/>
+  <lot x="133" y="56" level="0" width="87" height="24" map="edificios/way_1204353485_techo.tbx"/>
+  <lot x="228" y="0" level="0" width="19" height="6" map="edificios/way_1204353495_techo.tbx"/>
+  <lot x="214" y="9" level="0" width="8" height="18" map="edificios/way_1328669862_techo.tbx"/>
+ </cell>
+ <cell x="0" y="1" map="tmxexport/megaplaza_0_1.tmx">
+  <lot x="229" y="4" level="0" width="17" height="22" map="edificios/way_264271407.tbx"/>
+  <lot x="51" y="174" level="0" width="25" height="30" map="edificios/way_298885432.tbx"/>
+  <lot x="110" y="179" level="0" width="27" height="18" map="edificios/way_435209663.tbx"/>
+  <lot x="132" y="246" level="0" width="19" height="32" map="edificios/way_440247247.tbx"/>
+  <lot x="73" y="101" level="0" width="22" height="28" map="edificios/way_440251121.tbx"/>
+  <lot x="0" y="5" level="0" width="3" height="13" map="edificios/way_440251123.tbx"/>
+  <lot x="59" y="144" level="0" width="10" height="8" map="edificios/way_440255118.tbx"/>
+  <lot x="102" y="210" level="0" width="43" height="45" map="edificios/way_440255119.tbx"/>
+  <lot x="106" y="135" level="0" width="24" height="14" map="edificios/way_440255125.tbx"/>
+  <lot x="107" y="105" level="0" width="17" height="18" map="edificios/way_440255126.tbx"/>
+  <lot x="98" y="81" level="0" width="20" height="9" map="edificios/way_440255129.tbx"/>
+  <lot x="56" y="65" level="0" width="9" height="10" map="edificios/way_440255130.tbx"/>
+  <lot x="57" y="75" level="0" width="10" height="11" map="edificios/way_440255131.tbx"/>
+  <lot x="55" y="47" level="0" width="9" height="8" map="edificios/way_440255132.tbx"/>
+  <lot x="100" y="7" level="0" width="10" height="11" map="edificios/way_440255135.tbx"/>
+  <lot x="102" y="159" level="0" width="18" height="14" map="edificios/way_440255139.tbx"/>
+  <lot x="83" y="34" level="0" width="34" height="25" map="edificios/way_440255140.tbx"/>
+  <lot x="6" y="157" level="0" width="13" height="12" map="edificios/way_440255145.tbx"/>
+  <lot x="106" y="255" level="0" width="30" height="27" map="edificios/way_440258357.tbx"/>
+  <lot x="73" y="179" level="0" width="15" height="24" map="edificios/way_805187073.tbx"/>
+  <lot x="78" y="215" level="0" width="26" height="34" map="edificios/way_805188099.tbx"/>
+  <lot x="53" y="16" level="0" width="31" height="14" map="edificios/way_805195451.tbx"/>
+  <lot x="55" y="26" level="0" width="31" height="14" map="edificios/way_805196233.tbx"/>
+  <lot x="18" y="27" level="0" width="22" height="42" map="edificios/way_805196950.tbx"/>
+  <lot x="63" y="83" level="0" width="32" height="16" map="edificios/way_805197644.tbx"/>
+  <lot x="0" y="47" level="0" width="8" height="25" map="edificios/way_805198397.tbx"/>
+  <lot x="0" y="32" level="0" width="4" height="15" map="edificios/way_805198736.tbx"/>
+  <lot x="3" y="30" level="0" width="20" height="41" map="edificios/way_816689155.tbx"/>
+ </cell>
+ <cell x="1" y="1" map="tmxexport/megaplaza_1_1.tmx">
+  <lot x="57" y="233" level="0" width="123" height="66" map="edificios/way_392375218.tbx"/>
+  <lot x="49" y="214" level="0" width="66" height="38" map="edificios/way_392376982.tbx"/>
+  <lot x="121" y="181" level="0" width="55" height="55" map="edificios/way_392376984.tbx"/>
+  <lot x="200" y="189" level="0" width="96" height="92" map="edificios/way_392376986.tbx"/>
+  <lot x="158" y="29" level="0" width="22" height="78" map="edificios/way_392380774.tbx"/>
+  <lot x="143" y="130" level="0" width="21" height="20" map="edificios/way_394961337.tbx"/>
+  <lot x="0" y="19" level="0" width="171" height="211" map="edificios/way_440230294.tbx"/>
+  <lot x="163" y="13" level="0" width="83" height="93" map="edificios/way_440239798.tbx"/>
+  <lot x="171" y="226" level="0" width="32" height="47" map="edificios/way_440244420.tbx"/>
+  <lot x="37" y="14" level="0" width="42" height="22" map="edificios/way_440255144.tbx"/>
+  <lot x="190" y="73" level="0" width="23" height="26" map="edificios/way_616187958.tbx"/>
+  <lot x="194" y="185" level="0" width="67" height="52" map="edificios/way_616187971.tbx"/>
+  <lot x="172" y="180" level="0" width="38" height="41" map="edificios/way_616187972.tbx"/>
+  <lot x="219" y="135" level="0" width="44" height="42" map="edificios/way_616187973.tbx"/>
+  <lot x="185" y="50" level="0" width="8" height="8" map="edificios/way_616341960.tbx"/>
+  <lot x="208" y="170" level="0" width="22" height="28" map="edificios/way_620431362.tbx"/>
+  <lot x="195" y="226" level="0" width="60" height="25" map="edificios/way_620431363.tbx"/>
+  <lot x="205" y="207" level="0" width="15" height="12" map="edificios/way_620431364.tbx"/>
+  <lot x="238" y="172" level="0" width="17" height="14" map="edificios/way_620431365.tbx"/>
+  <lot x="170" y="220" level="0" width="7" height="14" map="edificios/way_620431367.tbx"/>
+  <lot x="176" y="173" level="0" width="15" height="8" map="edificios/way_620433705.tbx"/>
+  <lot x="179" y="90" level="0" width="15" height="8" map="edificios/way_620434408.tbx"/>
+  <lot x="210" y="83" level="0" width="17" height="8" map="edificios/way_620434409.tbx"/>
+  <lot x="171" y="76" level="0" width="20" height="8" map="edificios/way_620434410.tbx"/>
+  <lot x="136" y="119" level="0" width="6" height="6" map="edificios/way_620442405.tbx"/>
+  <lot x="106" y="136" level="0" width="4" height="4" map="edificios/way_620442411.tbx"/>
+  <lot x="192" y="101" level="0" width="9" height="5" map="edificios/way_620449668.tbx"/>
+  <lot x="203" y="102" level="0" width="6" height="4" map="edificios/way_620449670.tbx"/>
+  <lot x="207" y="43" level="0" width="14" height="18" map="edificios/way_620455948.tbx"/>
+  <lot x="197" y="3" level="0" width="34" height="47" map="edificios/way_620455949.tbx"/>
+  <lot x="216" y="129" level="0" width="52" height="30" map="edificios/way_620464528.tbx"/>
+  <lot x="227" y="91" level="0" width="6" height="10" map="edificios/way_620473230.tbx"/>
+  <lot x="229" y="101" level="0" width="5" height="4" map="edificios/way_620473232.tbx"/>
+  <lot x="214" y="90" level="0" width="10" height="5" map="edificios/way_620473233.tbx"/>
+  <lot x="98" y="168" level="0" width="6" height="9" map="edificios/way_620475462.tbx"/>
+  <lot x="1" y="29" level="0" width="6" height="13" map="edificios/way_620503054.tbx"/>
+  <lot x="3" y="12" level="0" width="11" height="29" map="edificios/way_620503055.tbx"/>
+  <lot x="19" y="124" level="0" width="66" height="106" map="edificios/relation_8604715.tbx"/>
+  <lot x="255" y="171" level="0" width="32" height="27" map="edificios/relation_8605620.tbx"/>
+  <lot x="108" y="138" level="0" width="9" height="9" map="edificios/way_620433712_techo.tbx"/>
+  <lot x="119" y="131" level="0" width="10" height="13" map="edificios/way_620433713_techo.tbx"/>
+  <lot x="128" y="126" level="0" width="8" height="12" map="edificios/way_620433714_techo.tbx"/>
+  <lot x="106" y="157" level="0" width="14" height="12" map="edificios/way_620433715_techo.tbx"/>
+  <lot x="121" y="151" level="0" width="16" height="12" map="edificios/way_620433716_techo.tbx"/>
+  <lot x="120" y="164" level="0" width="16" height="8" map="edificios/way_620433717_techo.tbx"/>
+  <lot x="136" y="161" level="0" width="16" height="12" map="edificios/way_620433718_techo.tbx"/>
+  <lot x="152" y="157" level="0" width="16" height="15" map="edificios/way_620433719_techo.tbx"/>
+  <lot x="135" y="151" level="0" width="16" height="12" map="edificios/way_620433720_techo.tbx"/>
+  <lot x="140" y="104" level="0" width="24" height="19" map="edificios/way_620453090_techo.tbx"/>
+  <lot x="109" y="122" level="0" width="13" height="13" map="edificios/way_1007390013_techo.tbx"/>
+  <lot x="95" y="234" level="0" width="32" height="21" map="edificios/way_1007660925_techo.tbx"/>
+ </cell>
+ <cell x="2" y="1" map="tmxexport/megaplaza_2_1.tmx">
+  <lot x="12" y="127" level="0" width="16" height="45" map="edificios/way_392376989.tbx"/>
+  <lot x="16" y="98" level="0" width="101" height="109" map="edificios/way_392376991.tbx"/>
+  <lot x="190" y="89" level="0" width="66" height="69" map="edificios/way_394967463.tbx"/>
+  <lot x="106" y="112" level="0" width="26" height="54" map="edificios/way_440239805.tbx"/>
+  <lot x="185" y="158" level="0" width="71" height="48" map="edificios/way_440244407.tbx"/>
+  <lot x="203" y="239" level="0" width="36" height="64" map="edificios/way_559577284.tbx"/>
+  <lot x="129" y="184" level="0" width="9" height="21" map="edificios/way_616188013.tbx"/>
+  <lot x="2" y="151" level="0" width="15" height="24" map="edificios/way_620431366.tbx"/>
+  <lot x="52" y="69" level="0" width="23" height="25" map="edificios/way_620473235.tbx"/>
+  <lot x="116" y="100" level="0" width="10" height="6" map="edificios/way_620473237.tbx"/>
+  <lot x="115" y="84" level="0" width="9" height="4" map="edificios/way_620497102.tbx"/>
+  <lot x="71" y="67" level="0" width="10" height="16" map="edificios/way_620499255.tbx"/>
+  <lot x="178" y="101" level="0" width="17" height="39" map="edificios/way_810385053.tbx"/>
+  <lot x="200" y="59" level="0" width="56" height="32" map="edificios/way_810560877.tbx"/>
+  <lot x="244" y="243" level="0" width="12" height="54" map="edificios/way_1374340209.tbx"/>
+ </cell>
+ <cell x="0" y="2" map="tmxexport/megaplaza_0_2.tmx">
+  <lot x="120" y="44" level="0" width="12" height="29" map="edificios/way_440255665.tbx"/>
+  <lot x="126" y="98" level="0" width="38" height="15" map="edificios/way_440255667.tbx"/>
+  <lot x="135" y="109" level="0" width="31" height="15" map="edificios/way_440258355.tbx"/>
+  <lot x="62" y="80" level="0" width="29" height="33" map="edificios/way_440258356.tbx"/>
+  <lot x="45" y="44" level="0" width="17" height="15" map="edificios/way_440258358.tbx"/>
+  <lot x="167" y="167" level="0" width="22" height="32" map="edificios/way_440258359.tbx"/>
+  <lot x="55" y="110" level="0" width="29" height="29" map="edificios/way_440258360.tbx"/>
+  <lot x="165" y="221" level="0" width="24" height="18" map="edificios/way_440258363.tbx"/>
+  <lot x="190" y="224" level="0" width="22" height="32" map="edificios/way_440258364.tbx"/>
+  <lot x="155" y="227" level="0" width="9" height="14" map="edificios/way_440258365.tbx"/>
+  <lot x="80" y="64" level="0" width="33" height="36" map="edificios/way_458784568.tbx"/>
+  <lot x="42" y="93" level="0" width="23" height="24" map="edificios/way_458784569.tbx"/>
+  <lot x="0" y="93" level="0" width="13" height="22" map="edificios/way_805168348.tbx"/>
+  <lot x="101" y="45" level="0" width="22" height="31" map="edificios/way_805186078.tbx"/>
+  <lot x="92" y="55" level="0" width="25" height="32" map="edificios/way_805186079.tbx"/>
+  <lot x="0" y="140" level="0" width="15" height="25" map="edificios/way_805186080.tbx"/>
+  <lot x="2" y="131" level="0" width="26" height="27" map="edificios/way_805186081.tbx"/>
+  <lot x="21" y="110" level="0" width="28" height="33" map="edificios/way_805186082.tbx"/>
+  <lot x="31" y="102" level="0" width="44" height="54" map="edificios/way_805186083.tbx"/>
+  <lot x="54" y="87" level="0" width="21" height="23" map="edificios/way_805186084.tbx"/>
+  <lot x="72" y="73" level="0" width="22" height="26" map="edificios/way_805186085.tbx"/>
+  <lot x="11" y="120" level="0" width="33" height="35" map="edificios/way_816689160.tbx"/>
+  <lot x="15" y="248" level="0" width="6" height="8" map="edificios/way_1386881312.tbx"/>
+  <lot x="132" y="194" level="0" width="17" height="12" map="edificios/way_1386881323.tbx"/>
+  <lot x="113" y="202" level="0" width="15" height="8" map="edificios/way_1386881324.tbx"/>
+  <lot x="138" y="86" level="0" width="24" height="15" map="edificios/way_1391514803.tbx"/>
+ </cell>
+ <cell x="1" y="2" map="tmxexport/megaplaza_1_2.tmx">
+  <lot x="24" y="56" level="0" width="35" height="26" map="edificios/way_264271426.tbx"/>
+  <lot x="78" y="129" level="0" width="81" height="111" map="edificios/way_440244424.tbx"/>
+  <lot x="3" y="119" level="0" width="34" height="19" map="edificios/way_440244426.tbx"/>
+  <lot x="34" y="108" level="0" width="39" height="21" map="edificios/way_440244427.tbx"/>
+  <lot x="89" y="112" level="0" width="48" height="23" map="edificios/way_440244428.tbx"/>
+  <lot x="189" y="76" level="0" width="31" height="54" map="edificios/way_1461948201.tbx"/>
+  <lot x="233" y="68" level="0" width="24" height="31" map="edificios/way_1461950414.tbx"/>
+  <lot x="205" y="245" level="0" width="61" height="11" map="edificios/relation_21864178.tbx"/>
+  <lot x="110" y="18" level="0" width="56" height="26" map="edificios/way_440250432_techo.tbx"/>
+  <lot x="8" y="14" level="0" width="37" height="25" map="edificios/way_620431358_techo.tbx"/>
+  <lot x="5" y="126" level="0" width="44" height="22" map="edificios/way_808631323_techo.tbx"/>
+  <lot x="202" y="168" level="0" width="25" height="42" map="edificios/way_808631325_techo.tbx"/>
+  <lot x="35" y="175" level="0" width="36" height="16" map="edificios/way_809018417_techo.tbx"/>
+  <lot x="221" y="165" level="0" width="27" height="55" map="edificios/way_1461948197_techo.tbx"/>
+  <lot x="240" y="161" level="0" width="26" height="43" map="edificios/way_1461948198_techo.tbx"/>
+ </cell>
+ <cell x="2" y="2" map="tmxexport/megaplaza_2_2.tmx">
+  <lot x="81" y="54" level="0" width="75" height="52" map="edificios/way_440244414.tbx"/>
+  <lot x="99" y="98" level="0" width="63" height="48" map="edificios/way_440244415.tbx"/>
+  <lot x="214" y="46" level="0" width="9" height="16" map="edificios/way_808960413.tbx"/>
+  <lot x="220" y="122" level="0" width="36" height="63" map="edificios/way_808964560.tbx"/>
+  <lot x="246" y="206" level="0" width="10" height="20" map="edificios/way_809403740.tbx"/>
+  <lot x="4" y="60" level="0" width="26" height="48" map="edificios/way_1461950415.tbx"/>
+  <lot x="2" y="45" level="0" width="20" height="11" map="edificios/way_1461950416.tbx"/>
+  <lot x="166" y="247" level="0" width="37" height="9" map="edificios/way_1574776104.tbx"/>
+  <lot x="166" y="247" level="0" width="30" height="3" map="edificios/way_1574776112.tbx"/>
+  <lot x="161" y="207" level="0" width="38" height="28" map="edificios/way_1574776116.tbx"/>
+  <lot x="18" y="234" level="0" width="62" height="22" map="edificios/way_1575087601.tbx"/>
+  <lot x="87" y="223" level="0" width="62" height="28" map="edificios/way_1575087602.tbx"/>
+  <lot x="61" y="253" level="0" width="20" height="3" map="edificios/relation_21864180.tbx"/>
+  <lot x="90" y="242" level="0" width="61" height="14" map="edificios/relation_21864181.tbx"/>
+  <lot x="3" y="159" level="0" width="26" height="38" map="edificios/way_1461948199_techo.tbx"/>
+  <lot x="43" y="153" level="0" width="25" height="43" map="edificios/way_1461948200_techo.tbx"/>
+  <lot x="128" y="17" level="0" width="20" height="12" map="edificios/way_1461948210_techo.tbx"/>
+ </cell>
 </world>

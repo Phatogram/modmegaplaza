@@ -1,0 +1,7 @@
+# Sin conversion de fin de linea: generar_edificios.py compara hashes de los .tbx
+*.tbx -text
+*.tmx -text
+*.pzw -text
+*.lotheader binary
+*.lotpack binary
+*.bin binary
