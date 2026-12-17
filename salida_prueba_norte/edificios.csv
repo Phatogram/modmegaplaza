@@ -1,0 +1,98 @@
+osm_id,origen,categoria,nombre,x,y,ancho,largo,pisos,celda,x_celda,y_celda,lote_sugerido
+way/458784111,way,comercio,Cineplanet,266,-89,42,121,,"1,0",10,-89,tienda en fila / strip mall
+way/1195940268,way,comercio,Inkafarma,230,-83,35,113,,"1,0",-26,-83,tienda en fila / strip mall
+way/1007641581,way,educacion,,440,-41,28,49,5,"1,0",184,-41,escuela (West Point/Riverside)
+way/458784106,way,otro,,340,-28,26,45,,"1,0",84,-28,elegir manualmente
+way/1007641579,way,otro,,320,-25,24,26,2,"1,0",64,-25,elegir manualmente
+way/1007641578,way,religion,Misión Cristiana Patmos,303,-22,24,52,,"1,0",47,-22,iglesia
+way/458784112,way,comercio,Bata,258,-16,26,50,,"1,0",2,-16,tienda en fila / strip mall
+way/1211982174,way,otro,,472,-7,14,13,,"1,0",216,-7,elegir manualmente
+way/1211982171,way,otro,,506,-7,8,8,,"1,0",250,-7,elegir manualmente
+way/1211982186,way,techo,,384,-3,11,22,,"1,0",128,-3,"techo abierto (gasolinera, cobertura de parking) -> pilares + techo"
+way/621817977,way,techo,,397,-3,30,20,,"1,0",141,-3,"techo abierto (gasolinera, cobertura de parking) -> pilares + techo"
+way/1212155056,way,otro,,338,-2,7,11,1,"1,0",82,-2,elegir manualmente
+way/1212155055,way,otro,,340,7,8,18,2,"1,0",84,7,elegir manualmente
+way/1212155057,way,otro,,325,10,14,18,,"1,0",69,10,elegir manualmente
+way/1212155052,way,otro,,347,12,36,13,,"1,0",91,12,elegir manualmente
+way/1007641594,way,otro,,246,28,19,10,,"1,0",-10,28,elegir manualmente
+way/1007419652,way,otro,,441,29,20,26,,"1,0",185,29,elegir manualmente
+way/621824589,way,otro,,402,35,11,25,,"1,0",146,35,elegir manualmente
+way/621824588,way,otro,,379,39,11,25,,"1,0",123,39,elegir manualmente
+way/621824587,way,otro,,354,43,11,25,,"1,0",98,43,elegir manualmente
+way/621824586,way,otro,,324,48,11,23,,"1,0",68,48,elegir manualmente
+way/621824585,way,otro,,300,51,11,25,,"1,0",44,51,elegir manualmente
+way/1007419650,way,otro,,464,53,11,25,,"1,0",208,53,elegir manualmente
+way/1007641593,way,otro,,280,56,11,24,,"1,0",24,56,elegir manualmente
+way/1007419651,way,otro,,445,56,11,25,,"1,0",189,56,elegir manualmente
+way/621824584,way,otro,,267,59,11,25,,"1,0",11,59,elegir manualmente
+way/1007419653,way,otro,,426,60,11,25,,"1,0",170,60,elegir manualmente
+way/621824583,way,otro,,251,61,11,25,,"1,0",-5,61,elegir manualmente
+way/621824590,way,otro,,406,61,11,25,,"1,0",150,61,elegir manualmente
+way/621824591,way,otro,,373,67,11,25,,"1,0",117,67,elegir manualmente
+way/1007641592,way,otro,,392,67,7,15,,"1,0",136,67,elegir manualmente
+way/805160865,way,departamentos,La Calera disco bar,327,70,12,25,4,"1,0",71,70,edificio de departamentos (Louisville)
+way/621824592,way,otro,,311,73,12,25,,"1,0",55,73,elegir manualmente
+way/1007641577,way,otro,,354,73,17,21,,"1,0",98,73,elegir manualmente
+way/633485498,way,otro,,288,80,11,21,,"1,0",32,80,elegir manualmente
+way/621824593,way,otro,,262,85,11,23,,"1,0",6,85,elegir manualmente
+way/1007414258,way,otro,,495,85,12,21,,"1,0",239,85,elegir manualmente
+way/621824598,way,otro,,475,87,11,25,,"1,0",219,87,elegir manualmente
+way/1007419647,way,otro,,456,92,8,20,,"1,0",200,92,elegir manualmente
+way/621824597,way,otro,,432,95,11,25,,"1,0",176,95,elegir manualmente
+way/1007419646,way,otro,,441,96,8,20,,"1,0",185,96,elegir manualmente
+way/805161203,way,otro,Asia disco club,374,100,12,24,2,"1,0",118,100,elegir manualmente
+way/621824596,way,otro,,405,100,11,25,,"1,0",149,100,elegir manualmente
+way/1007419644,way,otro,,360,106,8,20,,"1,0",104,106,elegir manualmente
+way/805157407,way,otro,Murcia club,326,107,12,25,3,"1,0",70,107,elegir manualmente
+way/1007419649,way,otro,,507,108,11,25,,"1,0",251,108,elegir manualmente
+way/621824602,way,otro,,489,109,11,25,,"1,0",233,109,elegir manualmente
+way/1007419643,way,otro,,346,110,8,20,,"1,0",90,110,elegir manualmente
+way/621824599,way,otro,,455,116,11,25,,"1,0",199,116,elegir manualmente
+way/538580099,way,religion,Emmanuel · Lima Norte,381,122,30,27,,"1,0",125,122,iglesia
+way/1007419645,way,otro,,435,122,8,20,,"1,0",179,122,elegir manualmente
+way/1007641591,way,otro,,412,125,15,11,,"1,0",156,125,elegir manualmente
+way/1007641590,way,otro,,371,128,11,25,,"1,0",115,128,elegir manualmente
+way/621824600,way,otro,,354,129,11,25,,"1,0",98,129,elegir manualmente
+way/1007641589,way,otro,,346,132,11,25,,"1,0",90,132,elegir manualmente
+way/1007419642,way,otro,,322,139,8,20,,"1,0",66,139,elegir manualmente
+way/1007419641,way,otro,,331,139,8,20,,"1,0",75,139,elegir manualmente
+way/1007414257,way,otro,,472,147,17,27,,"1,0",216,147,elegir manualmente
+way/1007414256,way,otro,,490,147,11,25,,"1,0",234,147,elegir manualmente
+way/1007414251,way,otro,,456,151,14,23,,"1,0",200,151,elegir manualmente
+way/1007414248,way,otro,,385,162,14,23,,"1,0",129,162,elegir manualmente
+way/1007414247,way,otro,,372,164,14,23,,"1,0",116,164,elegir manualmente
+way/440255143,way,otro,,344,165,25,25,,"1,0",88,165,elegir manualmente
+way/1007641588,way,otro,,504,172,11,24,,"1,0",248,172,elegir manualmente
+way/1007414246,way,otro,,325,173,14,23,,"1,0",69,173,elegir manualmente
+way/1007414245,way,otro,,312,175,14,23,,"1,0",56,175,elegir manualmente
+way/1007414253,way,otro,,474,176,14,23,,"1,0",218,176,elegir manualmente
+way/1007414252,way,otro,,463,178,14,23,,"1,0",207,178,elegir manualmente
+way/1007414244,way,otro,,280,181,21,20,,"1,0",24,181,elegir manualmente
+way/440255142,way,otro,,264,182,11,21,,"1,0",8,182,elegir manualmente
+way/1007414249,way,otro,,381,190,21,26,,"1,0",125,190,elegir manualmente
+way/440255141,way,departamentos,EsSalud - Centro de Atención Primaria III,360,192,19,28,5,"1,0",104,192,edificio de departamentos (Louisville)
+way/1007414243,way,otro,,302,202,11,24,,"1,0",46,202,elegir manualmente
+way/1007414242,way,otro,,290,205,11,24,,"1,0",34,205,elegir manualmente
+way/1007414250,way,otro,,335,206,9,16,,"1,0",79,206,elegir manualmente
+way/1007414241,way,otro,La Choza Náutica,280,207,11,24,,"1,0",24,207,elegir manualmente
+way/1007414240,way,otro,,266,210,11,24,,"1,0",10,210,elegir manualmente
+way/620455950,way,otro,,450,229,27,35,,"1,0",194,229,elegir manualmente
+way/440247251,parte,parte,,363,232,90,40,4,"1,0",107,232,parte de un edificio mayor (MegaPlaza) -> usar como huella
+way/264271105,way,comercio,Falabella,476,247,82,117,,"1,0",220,247,tienda en fila / strip mall
+way/620487121,way,otro,,257,250,22,6,,"1,0",1,250,elegir manualmente
+lote/1-0/012,generado,vivienda,,429,26,13,22,,"1,0",173,26,casa 10x21 (lote generado al frente de calle)
+lote/1-0/013,generado,vivienda,,388,32,13,22,,"1,0",132,32,casa 10x21 (lote generado al frente de calle)
+lote/1-0/014,generado,vivienda,,366,36,13,22,,"1,0",110,36,casa 10x21 (lote generado al frente de calle)
+lote/1-0/015,generado,vivienda,,341,40,13,22,,"1,0",85,40,casa 10x21 (lote generado al frente de calle)
+lote/1-0/016,generado,vivienda,,311,44,13,22,,"1,0",55,44,casa 10x21 (lote generado al frente de calle)
+lote/1-0/006,generado,vivienda,,338,71,13,22,,"1,0",82,71,casa 10x21 (lote generado al frente de calle)
+lote/1-0/005,generado,vivienda,,298,77,13,22,,"1,0",42,77,casa 10x21 (lote generado al frente de calle)
+lote/1-0/004,generado,vivienda,,462,86,13,22,,"1,0",206,86,casa 10x21 (lote generado al frente de calle)
+lote/1-0/003,generado,vivienda,,415,93,13,22,,"1,0",159,93,casa 10x21 (lote generado al frente de calle)
+lote/1-0/002,generado,vivienda,,385,98,13,22,,"1,0",129,98,casa 10x21 (lote generado al frente de calle)
+lote/1-0/001,generado,vivienda,,313,108,13,22,,"1,0",57,108,casa 10x21 (lote generado al frente de calle)
+lote/1-0/008,generado,vivienda,,475,113,13,22,,"1,0",219,113,casa 10x21 (lote generado al frente de calle)
+lote/1-0/007,generado,vivienda,,464,114,13,22,,"1,0",208,114,casa 10x21 (lote generado al frente de calle)
+lote/1-0/011,generado,vivienda,,487,179,12,22,,"1,0",231,179,casa 10x21 (lote generado al frente de calle)
+lote/1-0/010,generado,vivienda,,344,200,13,22,,"1,0",88,200,casa 10x21 (lote generado al frente de calle)
+lote/1-0/009,generado,vivienda,,312,205,13,22,,"1,0",56,205,casa 10x21 (lote generado al frente de calle)

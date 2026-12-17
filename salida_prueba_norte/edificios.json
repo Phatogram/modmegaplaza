@@ -1,0 +1,3407 @@
+[
+ {
+  "osm_id": "way/458784111",
+  "origen": "way",
+  "categoria": "comercio",
+  "nombre": "Cineplanet",
+  "x": 266,
+  "y": -89,
+  "ancho": 42,
+  "largo": 121,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 10,
+  "y_celda": -89,
+  "lote_sugerido": "tienda en fila / strip mall",
+  "poligono": [
+   [
+    265.7,
+    -85.6
+   ],
+   [
+    289.5,
+    -89.0
+   ],
+   [
+    298.8,
+    -29.5
+   ],
+   [
+    301.4,
+    -29.9
+   ],
+   [
+    303.0,
+    -19.2
+   ],
+   [
+    305.6,
+    -1.8
+   ],
+   [
+    303.3,
+    -1.5
+   ],
+   [
+    307.7,
+    28.3
+   ],
+   [
+    283.8,
+    31.9
+   ],
+   [
+    276.4,
+    -15.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1195940268",
+  "origen": "way",
+  "categoria": "comercio",
+  "nombre": "Inkafarma",
+  "x": 230,
+  "y": -83,
+  "ancho": 35,
+  "largo": 113,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": -26,
+  "y_celda": -83,
+  "lote_sugerido": "tienda en fila / strip mall",
+  "poligono": [
+   [
+    246.3,
+    30.3
+   ],
+   [
+    242.8,
+    7.2
+   ],
+   [
+    238.0,
+    -24.5
+   ],
+   [
+    234.8,
+    -45.5
+   ],
+   [
+    229.5,
+    -80.4
+   ],
+   [
+    246.8,
+    -82.9
+   ],
+   [
+    257.9,
+    -13.0
+   ],
+   [
+    264.3,
+    27.5
+   ],
+   [
+    263.6,
+    27.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641581",
+  "origen": "way",
+  "categoria": "educacion",
+  "nombre": "",
+  "x": 440,
+  "y": -41,
+  "ancho": 28,
+  "largo": 49,
+  "pisos": "5",
+  "celda": "1,0",
+  "x_celda": 184,
+  "y_celda": -41,
+  "lote_sugerido": "escuela (West Point/Riverside)",
+  "poligono": [
+   [
+    439.5,
+    -39.7
+   ],
+   [
+    441.4,
+    -27.6
+   ],
+   [
+    446.6,
+    7.8
+   ],
+   [
+    467.1,
+    4.7
+   ],
+   [
+    460.2,
+    -39.7
+   ],
+   [
+    446.4,
+    -37.7
+   ],
+   [
+    445.9,
+    -40.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/458784106",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 340,
+  "y": -28,
+  "ancho": 26,
+  "largo": 45,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 84,
+  "y_celda": -28,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    340.2,
+    -24.8
+   ],
+   [
+    360.0,
+    -27.8
+   ],
+   [
+    363.8,
+    -2.7
+   ],
+   [
+    366.3,
+    13.9
+   ],
+   [
+    346.5,
+    16.8
+   ],
+   [
+    345.1,
+    7.5
+   ],
+   [
+    343.6,
+    -2.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641579",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 320,
+  "y": -25,
+  "ancho": 24,
+  "largo": 26,
+  "pisos": "2",
+  "celda": "1,0",
+  "x_celda": 64,
+  "y_celda": -25,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    319.9,
+    -21.7
+   ],
+   [
+    323.3,
+    0.7
+   ],
+   [
+    338.2,
+    -1.5
+   ],
+   [
+    343.6,
+    -2.3
+   ],
+   [
+    340.2,
+    -24.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641578",
+  "origen": "way",
+  "categoria": "religion",
+  "nombre": "Misión Cristiana Patmos",
+  "x": 303,
+  "y": -22,
+  "ancho": 24,
+  "largo": 52,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 47,
+  "y_celda": -22,
+  "lote_sugerido": "iglesia",
+  "poligono": [
+   [
+    303.0,
+    -19.2
+   ],
+   [
+    305.6,
+    -1.8
+   ],
+   [
+    310.5,
+    30.5
+   ],
+   [
+    327.5,
+    27.9
+   ],
+   [
+    325.0,
+    11.5
+   ],
+   [
+    323.3,
+    0.7
+   ],
+   [
+    319.9,
+    -21.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/458784112",
+  "origen": "way",
+  "categoria": "comercio",
+  "nombre": "Bata",
+  "x": 258,
+  "y": -16,
+  "ancho": 26,
+  "largo": 50,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 2,
+  "y_celda": -16,
+  "lote_sugerido": "tienda en fila / strip mall",
+  "poligono": [
+   [
+    257.9,
+    -13.0
+   ],
+   [
+    276.4,
+    -15.8
+   ],
+   [
+    283.8,
+    31.9
+   ],
+   [
+    265.4,
+    34.6
+   ],
+   [
+    264.3,
+    27.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1211982174",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 472,
+  "y": -7,
+  "ancho": 14,
+  "largo": 13,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 216,
+  "y_celda": -7,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    473.1,
+    6.0
+   ],
+   [
+    472.2,
+    0.2
+   ],
+   [
+    480.8,
+    -1.1
+   ],
+   [
+    480.0,
+    -6.3
+   ],
+   [
+    484.9,
+    -7.0
+   ],
+   [
+    486.6,
+    4.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1211982171",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 506,
+  "y": -7,
+  "ancho": 8,
+  "largo": 8,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 250,
+  "y_celda": -7,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    505.8,
+    -5.7
+   ],
+   [
+    512.6,
+    -6.7
+   ],
+   [
+    513.7,
+    -0.1
+   ],
+   [
+    506.9,
+    1.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1211982186",
+  "origen": "way",
+  "categoria": "techo",
+  "nombre": "",
+  "x": 384,
+  "y": -3,
+  "ancho": 11,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 128,
+  "y_celda": -3,
+  "lote_sugerido": "techo abierto (gasolinera, cobertura de parking) -> pilares + techo",
+  "poligono": [
+   [
+    387.7,
+    19.1
+   ],
+   [
+    387.4,
+    16.7
+   ],
+   [
+    384.5,
+    -2.2
+   ],
+   [
+    392.5,
+    -3.3
+   ],
+   [
+    395.5,
+    17.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621817977",
+  "origen": "way",
+  "categoria": "techo",
+  "nombre": "",
+  "x": 397,
+  "y": -3,
+  "ancho": 30,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 141,
+  "y_celda": -3,
+  "lote_sugerido": "techo abierto (gasolinera, cobertura de parking) -> pilares + techo",
+  "poligono": [
+   [
+    397.4,
+    -1.3
+   ],
+   [
+    400.0,
+    17.2
+   ],
+   [
+    413.3,
+    15.2
+   ],
+   [
+    412.9,
+    13.0
+   ],
+   [
+    427.2,
+    10.8
+   ],
+   [
+    425.4,
+    -1.5
+   ],
+   [
+    418.0,
+    -0.5
+   ],
+   [
+    418.1,
+    0.8
+   ],
+   [
+    412.7,
+    1.4
+   ],
+   [
+    412.0,
+    -3.2
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1212155056",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 338,
+  "y": -2,
+  "ancho": 7,
+  "largo": 11,
+  "pisos": "1",
+  "celda": "1,0",
+  "x_celda": 82,
+  "y_celda": -2,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    339.7,
+    8.3
+   ],
+   [
+    338.2,
+    -1.5
+   ],
+   [
+    343.6,
+    -2.3
+   ],
+   [
+    345.1,
+    7.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1212155055",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 340,
+  "y": 7,
+  "ancho": 8,
+  "largo": 18,
+  "pisos": "2",
+  "celda": "1,0",
+  "x_celda": 84,
+  "y_celda": 7,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    342.3,
+    25.7
+   ],
+   [
+    347.8,
+    24.9
+   ],
+   [
+    346.5,
+    16.8
+   ],
+   [
+    345.1,
+    7.5
+   ],
+   [
+    339.7,
+    8.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1212155057",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 325,
+  "y": 10,
+  "ancho": 14,
+  "largo": 18,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 69,
+  "y_celda": 10,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    327.5,
+    27.9
+   ],
+   [
+    338.9,
+    26.2
+   ],
+   [
+    337.9,
+    19.3
+   ],
+   [
+    334.4,
+    19.8
+   ],
+   [
+    332.9,
+    10.3
+   ],
+   [
+    325.0,
+    11.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1212155052",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 347,
+  "y": 12,
+  "ancho": 36,
+  "largo": 13,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 91,
+  "y_celda": 12,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    346.5,
+    16.8
+   ],
+   [
+    347.8,
+    24.9
+   ],
+   [
+    380.8,
+    19.9
+   ],
+   [
+    382.5,
+    17.4
+   ],
+   [
+    381.6,
+    11.6
+   ],
+   [
+    366.3,
+    13.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641594",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 246,
+  "y": 28,
+  "ancho": 19,
+  "largo": 10,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": -10,
+  "y_celda": 28,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    246.3,
+    30.3
+   ],
+   [
+    247.4,
+    37.4
+   ],
+   [
+    249.8,
+    37.0
+   ],
+   [
+    259.2,
+    35.6
+   ],
+   [
+    264.8,
+    34.7
+   ],
+   [
+    263.6,
+    27.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419652",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 441,
+  "y": 29,
+  "ancho": 20,
+  "largo": 26,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 185,
+  "y_celda": 29,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    441.2,
+    31.9
+   ],
+   [
+    444.7,
+    55.8
+   ],
+   [
+    461.4,
+    53.3
+   ],
+   [
+    457.9,
+    29.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824589",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 402,
+  "y": 35,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 146,
+  "y_celda": 35,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    401.9,
+    36.2
+   ],
+   [
+    405.0,
+    60.6
+   ],
+   [
+    412.7,
+    59.7
+   ],
+   [
+    409.6,
+    35.2
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824588",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 379,
+  "y": 39,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 123,
+  "y_celda": 39,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    378.5,
+    40.3
+   ],
+   [
+    381.6,
+    64.8
+   ],
+   [
+    389.4,
+    63.8
+   ],
+   [
+    386.2,
+    39.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824587",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 354,
+  "y": 43,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 98,
+  "y_celda": 43,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    354.1,
+    44.3
+   ],
+   [
+    357.2,
+    68.8
+   ],
+   [
+    364.9,
+    67.8
+   ],
+   [
+    361.8,
+    43.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824586",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 324,
+  "y": 48,
+  "ancho": 11,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 68,
+  "y_celda": 48,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    324.0,
+    48.8
+   ],
+   [
+    327.0,
+    71.1
+   ],
+   [
+    334.7,
+    69.7
+   ],
+   [
+    331.7,
+    47.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824585",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 300,
+  "y": 51,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 44,
+  "y_celda": 51,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    299.6,
+    51.6
+   ],
+   [
+    302.7,
+    76.0
+   ],
+   [
+    310.4,
+    75.0
+   ],
+   [
+    307.3,
+    50.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419650",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 464,
+  "y": 53,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 208,
+  "y_celda": 53,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    464.5,
+    54.3
+   ],
+   [
+    467.6,
+    78.8
+   ],
+   [
+    475.3,
+    77.8
+   ],
+   [
+    472.2,
+    53.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641593",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 280,
+  "y": 56,
+  "ancho": 11,
+  "largo": 24,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 24,
+  "y_celda": 56,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    280.5,
+    56.8
+   ],
+   [
+    284.4,
+    79.3
+   ],
+   [
+    291.3,
+    78.1
+   ],
+   [
+    287.3,
+    55.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419651",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 445,
+  "y": 56,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 189,
+  "y_celda": 56,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    444.9,
+    56.9
+   ],
+   [
+    448.0,
+    81.4
+   ],
+   [
+    455.7,
+    80.4
+   ],
+   [
+    452.6,
+    56.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824584",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 267,
+  "y": 59,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 11,
+  "y_celda": 59,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    267.0,
+    59.7
+   ],
+   [
+    270.1,
+    84.2
+   ],
+   [
+    277.8,
+    83.2
+   ],
+   [
+    274.7,
+    58.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419653",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 426,
+  "y": 60,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 170,
+  "y_celda": 60,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    426.0,
+    61.3
+   ],
+   [
+    429.1,
+    85.8
+   ],
+   [
+    436.8,
+    84.8
+   ],
+   [
+    433.7,
+    60.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824583",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 251,
+  "y": 61,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": -5,
+  "y_celda": 61,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    251.2,
+    62.3
+   ],
+   [
+    254.4,
+    86.8
+   ],
+   [
+    262.1,
+    85.8
+   ],
+   [
+    259.0,
+    61.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824590",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 406,
+  "y": 61,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 150,
+  "y_celda": 61,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    405.7,
+    62.4
+   ],
+   [
+    408.8,
+    86.9
+   ],
+   [
+    416.5,
+    85.9
+   ],
+   [
+    413.4,
+    61.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824591",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 373,
+  "y": 67,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 117,
+  "y_celda": 67,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    373.1,
+    68.0
+   ],
+   [
+    376.2,
+    92.5
+   ],
+   [
+    383.9,
+    91.5
+   ],
+   [
+    380.8,
+    67.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641592",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 392,
+  "y": 67,
+  "ancho": 7,
+  "largo": 15,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 136,
+  "y_celda": 67,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    391.8,
+    67.6
+   ],
+   [
+    393.5,
+    82.0
+   ],
+   [
+    399.2,
+    81.3
+   ],
+   [
+    397.4,
+    66.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/805160865",
+  "origen": "way",
+  "categoria": "departamentos",
+  "nombre": "La Calera disco bar",
+  "x": 327,
+  "y": 70,
+  "ancho": 12,
+  "largo": 25,
+  "pisos": "4",
+  "celda": "1,0",
+  "x_celda": 71,
+  "y_celda": 70,
+  "lote_sugerido": "edificio de departamentos (Louisville)",
+  "poligono": [
+   [
+    334.7,
+    69.7
+   ],
+   [
+    327.0,
+    71.1
+   ],
+   [
+    331.2,
+    94.7
+   ],
+   [
+    338.9,
+    93.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824592",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 311,
+  "y": 73,
+  "ancho": 12,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 55,
+  "y_celda": 73,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    311.0,
+    74.2
+   ],
+   [
+    314.5,
+    98.1
+   ],
+   [
+    322.7,
+    96.7
+   ],
+   [
+    319.9,
+    73.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641577",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 354,
+  "y": 73,
+  "ancho": 17,
+  "largo": 21,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 98,
+  "y_celda": 73,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    353.6,
+    74.9
+   ],
+   [
+    356.8,
+    93.3
+   ],
+   [
+    370.4,
+    91.0
+   ],
+   [
+    367.2,
+    72.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/633485498",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 288,
+  "y": 80,
+  "ancho": 11,
+  "largo": 21,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 32,
+  "y_celda": 80,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    287.9,
+    81.2
+   ],
+   [
+    291.5,
+    100.6
+   ],
+   [
+    298.9,
+    99.2
+   ],
+   [
+    295.3,
+    79.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824593",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 262,
+  "y": 85,
+  "ancho": 11,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 6,
+  "y_celda": 85,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    262.3,
+    86.0
+   ],
+   [
+    265.9,
+    107.7
+   ],
+   [
+    273.6,
+    106.7
+   ],
+   [
+    270.0,
+    85.1
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414258",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 495,
+  "y": 85,
+  "ancho": 12,
+  "largo": 21,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 239,
+  "y_celda": 85,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    495.5,
+    86.0
+   ],
+   [
+    498.2,
+    106.3
+   ],
+   [
+    507.2,
+    105.1
+   ],
+   [
+    504.5,
+    84.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824598",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 475,
+  "y": 87,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 219,
+  "y_celda": 87,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    475.2,
+    88.0
+   ],
+   [
+    478.4,
+    112.5
+   ],
+   [
+    486.1,
+    111.5
+   ],
+   [
+    483.0,
+    87.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419647",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 456,
+  "y": 92,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 200,
+  "y_celda": 92,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    455.8,
+    92.5
+   ],
+   [
+    458.6,
+    112.3
+   ],
+   [
+    463.3,
+    111.7
+   ],
+   [
+    460.5,
+    91.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824597",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 432,
+  "y": 95,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 176,
+  "y_celda": 95,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    431.6,
+    96.1
+   ],
+   [
+    434.8,
+    120.6
+   ],
+   [
+    442.5,
+    119.6
+   ],
+   [
+    439.4,
+    95.1
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419646",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 441,
+  "y": 96,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 185,
+  "y_celda": 96,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    441.1,
+    96.4
+   ],
+   [
+    443.9,
+    116.2
+   ],
+   [
+    448.6,
+    115.6
+   ],
+   [
+    445.7,
+    95.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/805161203",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "Asia disco club",
+  "x": 374,
+  "y": 100,
+  "ancho": 12,
+  "largo": 24,
+  "pisos": "2",
+  "celda": "1,0",
+  "x_celda": 118,
+  "y_celda": 100,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    373.6,
+    100.8
+   ],
+   [
+    377.3,
+    123.9
+   ],
+   [
+    385.5,
+    122.6
+   ],
+   [
+    381.8,
+    99.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824596",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 405,
+  "y": 100,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 149,
+  "y_celda": 100,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    405.0,
+    100.7
+   ],
+   [
+    408.2,
+    125.1
+   ],
+   [
+    415.9,
+    124.2
+   ],
+   [
+    412.8,
+    99.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419644",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 360,
+  "y": 106,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 104,
+  "y_celda": 106,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    360.2,
+    106.5
+   ],
+   [
+    363.0,
+    126.3
+   ],
+   [
+    367.7,
+    125.6
+   ],
+   [
+    364.8,
+    105.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/805157407",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "Murcia club",
+  "x": 326,
+  "y": 107,
+  "ancho": 12,
+  "largo": 25,
+  "pisos": "3",
+  "celda": "1,0",
+  "x_celda": 70,
+  "y_celda": 107,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    325.7,
+    107.9
+   ],
+   [
+    329.3,
+    131.3
+   ],
+   [
+    337.6,
+    130.1
+   ],
+   [
+    334.0,
+    106.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419649",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 507,
+  "y": 108,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 251,
+  "y_celda": 108,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    507.1,
+    108.9
+   ],
+   [
+    510.2,
+    133.4
+   ],
+   [
+    517.9,
+    132.4
+   ],
+   [
+    514.8,
+    107.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824602",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 489,
+  "y": 109,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 233,
+  "y_celda": 109,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    488.7,
+    110.2
+   ],
+   [
+    491.9,
+    134.7
+   ],
+   [
+    499.6,
+    133.7
+   ],
+   [
+    496.5,
+    109.2
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419643",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 346,
+  "y": 110,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 90,
+  "y_celda": 110,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    345.9,
+    110.2
+   ],
+   [
+    348.7,
+    130.0
+   ],
+   [
+    353.4,
+    129.3
+   ],
+   [
+    350.5,
+    109.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824599",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 455,
+  "y": 116,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 199,
+  "y_celda": 116,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    454.7,
+    116.9
+   ],
+   [
+    457.8,
+    141.3
+   ],
+   [
+    465.5,
+    140.4
+   ],
+   [
+    462.4,
+    115.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/538580099",
+  "origen": "way",
+  "categoria": "religion",
+  "nombre": "Emmanuel · Lima Norte",
+  "x": 381,
+  "y": 122,
+  "ancho": 30,
+  "largo": 27,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 125,
+  "y_celda": 122,
+  "lote_sugerido": "iglesia",
+  "poligono": [
+   [
+    384.2,
+    149.0
+   ],
+   [
+    381.0,
+    126.9
+   ],
+   [
+    407.0,
+    122.0
+   ],
+   [
+    411.4,
+    144.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419645",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 435,
+  "y": 122,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 179,
+  "y_celda": 122,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    434.9,
+    122.6
+   ],
+   [
+    437.7,
+    142.4
+   ],
+   [
+    442.4,
+    141.8
+   ],
+   [
+    439.6,
+    122.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641591",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 412,
+  "y": 125,
+  "ancho": 15,
+  "largo": 11,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 156,
+  "y_celda": 125,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    412.0,
+    126.9
+   ],
+   [
+    413.3,
+    135.4
+   ],
+   [
+    426.8,
+    133.4
+   ],
+   [
+    425.5,
+    124.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641590",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 371,
+  "y": 128,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 115,
+  "y_celda": 128,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    370.6,
+    128.5
+   ],
+   [
+    373.8,
+    152.9
+   ],
+   [
+    381.5,
+    152.0
+   ],
+   [
+    378.4,
+    127.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/621824600",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 354,
+  "y": 129,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 98,
+  "y_celda": 129,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    354.3,
+    130.3
+   ],
+   [
+    357.5,
+    154.7
+   ],
+   [
+    365.2,
+    153.8
+   ],
+   [
+    362.0,
+    129.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641589",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 346,
+  "y": 132,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 90,
+  "y_celda": 132,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    345.8,
+    132.6
+   ],
+   [
+    348.9,
+    157.1
+   ],
+   [
+    356.7,
+    156.1
+   ],
+   [
+    353.5,
+    131.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419642",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 322,
+  "y": 139,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 66,
+  "y_celda": 139,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    321.7,
+    140.1
+   ],
+   [
+    324.5,
+    159.9
+   ],
+   [
+    329.2,
+    159.2
+   ],
+   [
+    326.4,
+    139.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007419641",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 331,
+  "y": 139,
+  "ancho": 8,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 75,
+  "y_celda": 139,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    330.9,
+    139.6
+   ],
+   [
+    333.8,
+    159.4
+   ],
+   [
+    338.4,
+    158.7
+   ],
+   [
+    335.6,
+    138.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414257",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 472,
+  "y": 147,
+  "ancho": 17,
+  "largo": 27,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 216,
+  "y_celda": 147,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    472.0,
+    149.5
+   ],
+   [
+    475.9,
+    174.4
+   ],
+   [
+    488.8,
+    172.4
+   ],
+   [
+    484.9,
+    147.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414256",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 490,
+  "y": 147,
+  "ancho": 11,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 234,
+  "y_celda": 147,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    490.4,
+    147.9
+   ],
+   [
+    493.5,
+    172.3
+   ],
+   [
+    501.2,
+    171.4
+   ],
+   [
+    498.1,
+    146.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414251",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 456,
+  "y": 151,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 200,
+  "y_celda": 151,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    456.4,
+    152.5
+   ],
+   [
+    460.3,
+    173.9
+   ],
+   [
+    469.9,
+    172.2
+   ],
+   [
+    465.9,
+    150.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414248",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 385,
+  "y": 162,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 129,
+  "y_celda": 162,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    384.6,
+    163.9
+   ],
+   [
+    388.5,
+    185.3
+   ],
+   [
+    398.1,
+    183.6
+   ],
+   [
+    394.1,
+    162.2
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414247",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 372,
+  "y": 164,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 116,
+  "y_celda": 164,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    372.3,
+    165.8
+   ],
+   [
+    376.3,
+    187.3
+   ],
+   [
+    385.9,
+    185.5
+   ],
+   [
+    381.9,
+    164.1
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/440255143",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 344,
+  "y": 165,
+  "ancho": 25,
+  "largo": 25,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 88,
+  "y_celda": 165,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    344.3,
+    168.6
+   ],
+   [
+    347.8,
+    190.7
+   ],
+   [
+    369.7,
+    187.4
+   ],
+   [
+    366.3,
+    165.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007641588",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 504,
+  "y": 172,
+  "ancho": 11,
+  "largo": 24,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 248,
+  "y_celda": 172,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    503.5,
+    172.9
+   ],
+   [
+    506.7,
+    195.9
+   ],
+   [
+    514.8,
+    194.8
+   ],
+   [
+    511.6,
+    171.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414246",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 325,
+  "y": 173,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 69,
+  "y_celda": 173,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    325.0,
+    174.6
+   ],
+   [
+    328.9,
+    196.0
+   ],
+   [
+    338.5,
+    194.3
+   ],
+   [
+    334.5,
+    172.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414245",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 312,
+  "y": 175,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 56,
+  "y_celda": 175,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    311.8,
+    176.6
+   ],
+   [
+    315.8,
+    198.0
+   ],
+   [
+    325.3,
+    196.2
+   ],
+   [
+    321.3,
+    174.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414253",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 474,
+  "y": 176,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 218,
+  "y_celda": 176,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    474.2,
+    177.5
+   ],
+   [
+    478.2,
+    198.9
+   ],
+   [
+    487.7,
+    197.2
+   ],
+   [
+    483.7,
+    175.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414252",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 463,
+  "y": 178,
+  "ancho": 14,
+  "largo": 23,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 207,
+  "y_celda": 178,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    463.4,
+    179.7
+   ],
+   [
+    467.4,
+    201.1
+   ],
+   [
+    477.0,
+    199.4
+   ],
+   [
+    473.0,
+    177.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414244",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 280,
+  "y": 181,
+  "ancho": 21,
+  "largo": 20,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 24,
+  "y_celda": 181,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    279.6,
+    183.4
+   ],
+   [
+    282.2,
+    201.0
+   ],
+   [
+    300.6,
+    198.3
+   ],
+   [
+    297.9,
+    180.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/440255142",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 264,
+  "y": 182,
+  "ancho": 11,
+  "largo": 21,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 8,
+  "y_celda": 182,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    264.1,
+    183.1
+   ],
+   [
+    267.5,
+    203.3
+   ],
+   [
+    274.6,
+    202.1
+   ],
+   [
+    271.2,
+    181.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414249",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 381,
+  "y": 190,
+  "ancho": 21,
+  "largo": 26,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 125,
+  "y_celda": 190,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    380.5,
+    192.6
+   ],
+   [
+    384.8,
+    215.8
+   ],
+   [
+    401.7,
+    212.7
+   ],
+   [
+    397.4,
+    189.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/440255141",
+  "origen": "way",
+  "categoria": "departamentos",
+  "nombre": "EsSalud - Centro de Atención Primaria III",
+  "x": 360,
+  "y": 192,
+  "ancho": 19,
+  "largo": 28,
+  "pisos": "5",
+  "celda": "1,0",
+  "x_celda": 104,
+  "y_celda": 192,
+  "lote_sugerido": "edificio de departamentos (Louisville)",
+  "poligono": [
+   [
+    360.5,
+    193.6
+   ],
+   [
+    364.5,
+    219.4
+   ],
+   [
+    375.1,
+    218.4
+   ],
+   [
+    374.1,
+    213.7
+   ],
+   [
+    379.9,
+    212.9
+   ],
+   [
+    376.2,
+    191.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414243",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 302,
+  "y": 202,
+  "ancho": 11,
+  "largo": 24,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 46,
+  "y_celda": 202,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    301.7,
+    203.5
+   ],
+   [
+    305.3,
+    226.2
+   ],
+   [
+    312.9,
+    225.0
+   ],
+   [
+    309.3,
+    202.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414242",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 290,
+  "y": 205,
+  "ancho": 11,
+  "largo": 24,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 34,
+  "y_celda": 205,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    289.7,
+    206.6
+   ],
+   [
+    293.4,
+    229.4
+   ],
+   [
+    300.9,
+    228.2
+   ],
+   [
+    297.3,
+    205.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414250",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 335,
+  "y": 206,
+  "ancho": 9,
+  "largo": 16,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 79,
+  "y_celda": 206,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    335.4,
+    206.7
+   ],
+   [
+    337.6,
+    221.5
+   ],
+   [
+    344.6,
+    220.5
+   ],
+   [
+    342.3,
+    205.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414241",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "La Choza Náutica",
+  "x": 280,
+  "y": 207,
+  "ancho": 11,
+  "largo": 24,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 24,
+  "y_celda": 207,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    280.0,
+    207.9
+   ],
+   [
+    283.6,
+    230.6
+   ],
+   [
+    291.2,
+    229.4
+   ],
+   [
+    287.5,
+    206.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/1007414240",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 266,
+  "y": 210,
+  "ancho": 11,
+  "largo": 24,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 10,
+  "y_celda": 210,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    266.1,
+    210.7
+   ],
+   [
+    269.8,
+    233.4
+   ],
+   [
+    277.4,
+    232.2
+   ],
+   [
+    273.7,
+    209.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/620455950",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 450,
+  "y": 229,
+  "ancho": 27,
+  "largo": 35,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 194,
+  "y_celda": 229,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    450.2,
+    232.0
+   ],
+   [
+    453.3,
+    259.9
+   ],
+   [
+    453.7,
+    263.6
+   ],
+   [
+    477.2,
+    258.9
+   ],
+   [
+    476.0,
+    252.7
+   ],
+   [
+    472.4,
+    228.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/440247251",
+  "origen": "parte",
+  "categoria": "parte",
+  "nombre": "",
+  "x": 363,
+  "y": 232,
+  "ancho": 90,
+  "largo": 40,
+  "pisos": "4",
+  "celda": "1,0",
+  "x_celda": 107,
+  "y_celda": 232,
+  "lote_sugerido": "parte de un edificio mayor (MegaPlaza) -> usar como huella",
+  "poligono": [
+   [
+    450.2,
+    232.0
+   ],
+   [
+    453.3,
+    259.9
+   ],
+   [
+    439.2,
+    261.9
+   ],
+   [
+    367.1,
+    272.0
+   ],
+   [
+    363.2,
+    247.2
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/264271105",
+  "origen": "way",
+  "categoria": "comercio",
+  "nombre": "Falabella",
+  "x": 476,
+  "y": 247,
+  "ancho": 82,
+  "largo": 117,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 220,
+  "y_celda": 247,
+  "lote_sugerido": "tienda en fila / strip mall",
+  "poligono": [
+   [
+    532.7,
+    247.3
+   ],
+   [
+    541.1,
+    282.4
+   ],
+   [
+    550.2,
+    320.2
+   ],
+   [
+    557.9,
+    352.4
+   ],
+   [
+    531.9,
+    357.9
+   ],
+   [
+    504.2,
+    363.8
+   ],
+   [
+    502.9,
+    359.5
+   ],
+   [
+    487.1,
+    304.9
+   ],
+   [
+    477.2,
+    258.9
+   ],
+   [
+    476.0,
+    252.7
+   ],
+   [
+    494.8,
+    247.8
+   ],
+   [
+    502.8,
+    253.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "way/620487121",
+  "origen": "way",
+  "categoria": "otro",
+  "nombre": "",
+  "x": 257,
+  "y": 250,
+  "ancho": 22,
+  "largo": 6,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 1,
+  "y_celda": 250,
+  "lote_sugerido": "elegir manualmente",
+  "poligono": [
+   [
+    256.7,
+    253.4
+   ],
+   [
+    257.1,
+    255.9
+   ],
+   [
+    278.4,
+    252.4
+   ],
+   [
+    278.0,
+    249.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/012",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 429,
+  "y": 26,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 173,
+  "y_celda": 26,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    438.6,
+    26.3
+   ],
+   [
+    428.7,
+    27.8
+   ],
+   [
+    431.9,
+    48.5
+   ],
+   [
+    441.8,
+    47.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/013",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 388,
+  "y": 32,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 132,
+  "y_celda": 32,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    398.4,
+    32.4
+   ],
+   [
+    388.5,
+    33.9
+   ],
+   [
+    391.6,
+    54.7
+   ],
+   [
+    401.5,
+    53.2
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/014",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 366,
+  "y": 36,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 110,
+  "y_celda": 36,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    375.6,
+    35.9
+   ],
+   [
+    365.7,
+    37.4
+   ],
+   [
+    368.9,
+    58.2
+   ],
+   [
+    378.8,
+    56.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/015",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 341,
+  "y": 40,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 85,
+  "y_celda": 40,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    350.9,
+    39.7
+   ],
+   [
+    341.0,
+    41.2
+   ],
+   [
+    344.2,
+    61.9
+   ],
+   [
+    354.1,
+    60.4
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/016",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 311,
+  "y": 44,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 55,
+  "y_celda": 44,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    321.2,
+    44.2
+   ],
+   [
+    311.4,
+    45.7
+   ],
+   [
+    314.5,
+    66.5
+   ],
+   [
+    324.4,
+    65.0
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/006",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 338,
+  "y": 71,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 82,
+  "y_celda": 71,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    340.6,
+    93.5
+   ],
+   [
+    350.5,
+    92.0
+   ],
+   [
+    347.5,
+    71.2
+   ],
+   [
+    337.6,
+    72.7
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/005",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 298,
+  "y": 77,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 42,
+  "y_celda": 77,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    301.1,
+    99.3
+   ],
+   [
+    311.0,
+    97.8
+   ],
+   [
+    307.9,
+    77.0
+   ],
+   [
+    298.0,
+    78.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/004",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 462,
+  "y": 86,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 206,
+  "y_celda": 86,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    462.1,
+    87.8
+   ],
+   [
+    472.0,
+    86.4
+   ],
+   [
+    475.0,
+    107.1
+   ],
+   [
+    465.1,
+    108.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/003",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 415,
+  "y": 93,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 159,
+  "y_celda": 93,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    414.6,
+    94.8
+   ],
+   [
+    424.5,
+    93.3
+   ],
+   [
+    427.5,
+    114.1
+   ],
+   [
+    417.6,
+    115.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/002",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 385,
+  "y": 98,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 129,
+  "y_celda": 98,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    384.9,
+    99.1
+   ],
+   [
+    394.8,
+    97.7
+   ],
+   [
+    397.9,
+    118.4
+   ],
+   [
+    388.0,
+    119.9
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/001",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 313,
+  "y": 108,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 57,
+  "y_celda": 108,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    312.7,
+    109.7
+   ],
+   [
+    322.6,
+    108.2
+   ],
+   [
+    325.6,
+    129.0
+   ],
+   [
+    315.7,
+    130.5
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/008",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 475,
+  "y": 113,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 219,
+  "y_celda": 113,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    478.1,
+    135.0
+   ],
+   [
+    488.0,
+    133.6
+   ],
+   [
+    485.0,
+    112.8
+   ],
+   [
+    475.1,
+    114.3
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/007",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 464,
+  "y": 114,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 208,
+  "y_celda": 114,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    467.2,
+    136.6
+   ],
+   [
+    477.1,
+    135.2
+   ],
+   [
+    474.1,
+    114.4
+   ],
+   [
+    464.2,
+    115.8
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/011",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 487,
+  "y": 179,
+  "ancho": 12,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 231,
+  "y_celda": 179,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    489.7,
+    200.9
+   ],
+   [
+    499.6,
+    199.7
+   ],
+   [
+    497.1,
+    178.9
+   ],
+   [
+    487.1,
+    180.1
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/010",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 344,
+  "y": 200,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 88,
+  "y_celda": 200,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    347.1,
+    222.3
+   ],
+   [
+    357.0,
+    220.7
+   ],
+   [
+    353.7,
+    200.0
+   ],
+   [
+    343.8,
+    201.6
+   ]
+  ]
+ },
+ {
+  "osm_id": "lote/1-0/009",
+  "origen": "generado",
+  "categoria": "vivienda",
+  "nombre": "",
+  "x": 312,
+  "y": 205,
+  "ancho": 13,
+  "largo": 22,
+  "pisos": "",
+  "celda": "1,0",
+  "x_celda": 56,
+  "y_celda": 205,
+  "lote_sugerido": "casa 10x21 (lote generado al frente de calle)",
+  "poligono": [
+   [
+    315.5,
+    227.3
+   ],
+   [
+    325.4,
+    225.7
+   ],
+   [
+    322.1,
+    205.0
+   ],
+   [
+    312.2,
+    206.5
+   ]
+  ]
+ }
+]

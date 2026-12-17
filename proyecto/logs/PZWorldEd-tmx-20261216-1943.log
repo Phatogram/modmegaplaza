@@ -1,0 +1,91 @@
+2026-12-16 19:43:26.732 [INFO] [pid:2688 thread:5af4] Logging to D:\mod\herramientas\PZ_Mapping_Tools_build20261205\settings\logs\PZWorldEd-20261216-194326-720-2688.log
+2026-12-16 19:43:26.733 [INFO] [pid:2688 thread:5af4] Installation root D:\mod\herramientas\PZ_Mapping_Tools_build20261205
+2026-12-16 19:43:26.733 [INFO] [pid:2688 thread:5af4] Application configuration D:\mod\herramientas\PZ_Mapping_Tools_build20261205\config
+2026-12-16 19:43:26.743 [INFO] [pid:2688 thread:5af4] Settings file D:\mod\herramientas\PZ_Mapping_Tools_build20261205\settings\TheIndieStone\PZWorldEd.ini
+2026-12-16 19:43:26.745 [INFO] [pid:2688 thread:5af4] Machine OS: Windows 10 Version 2009 | kernel: winnt 10.0.26300 | architecture: x86_64
+2026-12-16 19:43:26.746 [INFO] [pid:2688 thread:5af4] Machine CPU: 13th Gen Intel(R) Core(TM) i5-13420H | logical processors: 12
+2026-12-16 19:43:26.746 [INFO] [pid:2688 thread:5af4] Machine RAM: total 15.7 GiB | available at startup: 3.5 GiB
+2026-12-16 19:43:26.746 [INFO] [pid:2688 thread:5af4] Machine GPU/display adapters: Intel(R) UHD Graphics [active] | NVIDIA GeForce RTX 3050 6GB Laptop GPU
+2026-12-16 19:43:26.746 [INFO] [pid:2688 thread:5af4] Runtime: Qt 5.14.2 | Qt build ABI: x86_64-little_endian-llp64 | process: 64 bit
+2026-12-16 19:43:26.746 [INFO] [pid:2688 thread:5af4] Application Build 20261205
+2026-12-16 19:43:27.151 [INFO] [pid:2688 thread:5af4] Effective shared configuration directory D:\mod\herramientas\PZ_Mapping_Tools_build20261205\config
+2026-12-16 19:43:27.151 [INFO] [pid:2688 thread:5af4] Effective Tiles directory D:\mod\herramientas\PZ_Mapping_Tools_build20261205\Tiles
+2026-12-16 19:43:27.151 [INFO] [pid:2688 thread:5af4] Effective Project Zomboid directory C:\Program Files (x86)\Steam\steamapps\common\ProjectZomboid
+2026-12-16 19:43:27.159 [INFO] [pid:2688 thread:5af4] Portable basement source directory D:\mod\herramientas\PZ_Mapping_Tools_build20261205\pzby_tbx\basement_access [available] TBX/TMX files: 147
+2026-12-16 19:43:27.168 [INFO] [pid:2688 thread:5af4] Portable basement PZBY directory D:\mod\herramientas\PZ_Mapping_Tools_build20261205\pzby_tbx\binmap [available] PZBY/TBX/TMX files: 356
+2026-12-16 19:43:28.426 [INFO] [pid:2688 thread:5af4] Map reader workers: 8 for 12 logical processors
+2026-12-16 19:43:28.429 [INFO] [pid:2688 thread:5af4] Tileset image loading: 8 workers
+2026-12-16 19:43:29.319 [INFO] [pid:2688 thread:5af4] Main-window geometry restored: true
+2026-12-16 19:43:29.336 [INFO] [pid:2688 thread:5af4] Main-window dock layout restored: true
+2026-12-16 19:43:29.336 [INFO] [pid:2688 thread:5af4] Startup main-window size: QSize(1920, 1080) requested, QSize(1536, 912) available-screen fit
+2026-12-16 19:43:29.374 [INFO] [pid:2688 thread:5af4] Dock dimensions restored: left 336 right 364 left heights 391 390 right heights 499 302
+2026-12-16 19:43:29.593 [INFO] [pid:2688 thread:5af4] WorldEd interactive startup tasks begin
+2026-12-16 19:43:29.685 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_high_E.png" QSize(512, 128)
+2026-12-16 19:43:29.685 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_high_N.png" QSize(512, 128)
+2026-12-16 19:43:29.687 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_high_S.png" QSize(512, 128)
+2026-12-16 19:43:29.687 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_high_W.png" QSize(512, 128)
+2026-12-16 19:43:29.688 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_low_E.png" QSize(512, 128)
+2026-12-16 19:43:29.688 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_low_N.png" QSize(512, 128)
+2026-12-16 19:43:29.688 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_low_S.png" QSize(512, 128)
+2026-12-16 19:43:29.689 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_low_W.png" QSize(512, 128)
+2026-12-16 19:43:29.690 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_medium_E.png" QSize(512, 128)
+2026-12-16 19:43:29.691 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_medium_N.png" QSize(512, 128)
+2026-12-16 19:43:29.692 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_medium_S.png" QSize(512, 128)
+2026-12-16 19:43:29.693 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/chair_medium_W.png" QSize(512, 128)
+2026-12-16 19:43:29.693 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/ClockDigit.png" QSize(88, 32)
+2026-12-16 19:43:29.694 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/ClockDigitTiny.png" QSize(40, 10)
+2026-12-16 19:43:29.695 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/GUI_battery.png" QSize(192, 11)
+2026-12-16 19:43:29.696 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_BaseballHat_Fossoil.png" QSize(256, 32)
+2026-12-16 19:43:29.696 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_BaseballHat_Spiffos.png" QSize(256, 32)
+2026-12-16 19:43:29.697 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Cassette.png" QSize(256, 32)
+2026-12-16 19:43:29.697 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_ClayTool.png" QSize(256, 32)
+2026-12-16 19:43:29.699 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Dice.png" QSize(256, 96)
+2026-12-16 19:43:29.699 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Framepack_Large.png" QSize(256, 32)
+2026-12-16 19:43:29.700 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Framepack_Small.png" QSize(256, 32)
+2026-12-16 19:43:29.700 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Mace_Forged.png" QSize(256, 32)
+2026-12-16 19:43:29.700 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Spear_Forged.png" QSize(256, 32)
+2026-12-16 19:43:29.701 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_SpearHead_Forged.png" QSize(256, 32)
+2026-12-16 19:43:29.701 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Sword_Forged.png" QSize(256, 32)
+2026-12-16 19:43:29.702 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_SwordBlade_Forged.png" QSize(256, 32)
+2026-12-16 19:43:29.703 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Item_Wallet.png" QSize(256, 32)
+2026-12-16 19:43:29.704 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/mainfont2.png" QSize(2048, 128)
+2026-12-16 19:43:29.705 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/mask.png" QSize(1024, 128)
+2026-12-16 19:43:29.706 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Moodle_Bkg_Bad.png" QSize(256, 32)
+2026-12-16 19:43:29.706 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Moodle_Bkg_Good.png" QSize(256, 32)
+2026-12-16 19:43:29.707 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/QualityStar.png" QSize(88, 12)
+2026-12-16 19:43:29.707 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/snow.png" QSize(72, 8)
+2026-12-16 19:43:29.708 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_high_N_1.png" QSize(512, 128)
+2026-12-16 19:43:29.709 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_high_N_2.png" QSize(512, 128)
+2026-12-16 19:43:29.709 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_high_W_1.png" QSize(512, 128)
+2026-12-16 19:43:29.710 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_high_W_2.png" QSize(512, 128)
+2026-12-16 19:43:29.711 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_low_N_1.png" QSize(512, 128)
+2026-12-16 19:43:29.711 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_low_N_2.png" QSize(512, 128)
+2026-12-16 19:43:29.712 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_low_W_1.png" QSize(512, 128)
+2026-12-16 19:43:29.713 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_low_W_2.png" QSize(512, 128)
+2026-12-16 19:43:29.713 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_medium_N_1.png" QSize(512, 128)
+2026-12-16 19:43:29.713 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_medium_N_2.png" QSize(512, 128)
+2026-12-16 19:43:29.715 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_medium_W_1.png" QSize(512, 128)
+2026-12-16 19:43:29.715 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/table_medium_W_2.png" QSize(512, 128)
+2026-12-16 19:43:29.716 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/Weather_Moon_Phase.png" QSize(344, 43)
+2026-12-16 19:43:29.717 [WARNING] [pid:2688 thread:5af4] Ignoring undersized tileset PNG "D:/mod/herramientas/PZ_Mapping_Tools_build20261205/Tiles/2x/zombiefont2.png" QSize(1024, 128)
+2026-12-16 19:43:29.719 [INFO] [pid:2688 thread:5af4] Discovered new Tiles PNGs in memory: 9 (Tilesets.txt is unchanged; use the explicit Update Tilesets.txt command to persist them)
+2026-12-16 19:43:30.440 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/newtiledefinitions.tiles"
+2026-12-16 19:43:30.524 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/tiledefinitions_erosion.tiles"
+2026-12-16 19:43:30.529 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/tiledefinitions_overlays.tiles"
+2026-12-16 19:43:30.533 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/tiledefinitions_b42chunkcaching.tiles"
+2026-12-16 19:43:30.537 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/tiledefinitions_noiseworks.patch.tiles"
+2026-12-16 19:43:30.548 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/jumbo_trees_big.tiles"
+2026-12-16 19:43:30.551 [DEBUG] [pid:2688 thread:5af4] TileDefWatcher read  "C:/Program Files (x86)/Steam/steamapps/common/ProjectZomboid/media/tile_definitions/jumbo_trees.tiles"
+2026-12-16 19:43:36.323 [INFO] [pid:2688 thread:5af4] Tileset readiness check: requested 552 load-attempts 539 loaded 539 missing 13 pending 0
+2026-12-16 19:43:36.323 [WARNING] [pid:2688 thread:5af4] Missing tileset images (13): TileTrees, alokin_test_sheet, bed_overlays_large, blends_natural_01_TEST, blood_floor_large, camping_03 (ayrton orio's conflicted copy 2025-09-10), camping_04_on, e_debug_1, floors_overlay_wood_01, jumbo_tree_01, location_community_police_01, location_orphanage, vegetation_wall_01
+2026-12-16 19:43:36.326 [INFO] [pid:2688 thread:5af4] WorldEd loaded the complete tileset catalog before project startup: 552 entries
+2026-12-16 19:43:36.333 [INFO] [pid:2688 thread:5af4] Tileset image cache: 539 sheets, 49408 tiles, 39719 nonempty images, 38401 unique pixel buffers, 1691.9 MiB logical, 1655.7 MiB resident, 0.0 MiB retained CPU atlases, 1318 exact duplicates sharing 36.2 MiB
+2026-12-16 19:43:36.540 [INFO] [pid:2688 thread:5af4] Main-window geometry restored: true
+2026-12-16 19:43:36.561 [INFO] [pid:2688 thread:5af4] Main-window dock layout restored: true
+2026-12-16 19:43:36.561 [INFO] [pid:2688 thread:5af4] Startup main-window size: QSize(1920, 1080) requested, QSize(1536, 912) available-screen fit
+2026-12-16 19:43:36.561 [INFO] [pid:2688 thread:5af4] WorldEd interactive startup tasks complete
+2026-12-16 19:43:36.563 [INFO] [pid:2688 thread:5af4] Dock dimensions restored: left 336 right 364 left heights 391 390 right heights 499 302
+2026-12-16 19:43:50.794 [INFO] [pid:2688 thread:5af4] World project composition: cells 9, lots 0, objects 0, InGameMap features 0
+2026-12-16 19:43:51.017 [DEBUG] [pid:2688 thread:5af4] current document was  QObject(0x0)  is becoming  WorldDocument(0x28c8d2d63f0)
+2026-12-16 19:44:54.456 [INFO] [pid:2688 thread:5af4] BMP to TMX generation tilesets ready: 18 required by rules and blends
+2026-12-16 19:44:54.534 [DEBUG] [pid:2688 thread:5af4] LotsModel::cellContentsAboutToChange QPoint(1,1) (mine is QPoint(0,0) )

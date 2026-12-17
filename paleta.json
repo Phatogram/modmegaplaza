@@ -1,0 +1,51 @@
+{
+  "_nota": "Colores RGB que WorldEd/TileZed usan en 'BMP to TMX' (Rules.txt). VERIFICADO el 16-dic-2026 contra config/Rules.txt de PZ_Mapping_Tools build 20261205 (Unjammer): los 10 colores de 'base' coinciden exactamente con reglas bitmap=0; los 7 de 'veg' coinciden con reglas bitmap=1 salvo 'none' (0,0,0), que no tiene regla y significa 'sin vegetacion' (pixel negro). No se cambiaron nombres de claves para no romper scripts/generar_base.py.",
+  "_etiquetas_Rules_txt": {
+    "base": {
+      "dark_grass": "Dark Grass",
+      "medium_grass": "Medium Grass",
+      "light_grass": "Light Grass",
+      "sand": "Sand",
+      "light_asphalt": "Light Asphalt",
+      "medium_asphalt": "Medium Asphalt",
+      "dark_asphalt": "Dark Asphalt (main roads)",
+      "dirt": "Dirt",
+      "dirt_grass": "Dirt Grass",
+      "water": "Water"
+    },
+    "veg": {
+      "none": "(sin regla: pixel negro = sin vegetacion)",
+      "dense_forest": "Trees",
+      "dense_trees_grass": "Moderate Trees + Grass / Trees + {Dark,Medium,Light} grass",
+      "trees_grass": "Sparse Trees + Grass / Fir Trees + {Dark,Medium,Light} grass",
+      "mainly_grass": "Grass + Few Trees ({dark,medium,light})",
+      "light_long_grass": "Grass / {Dark,Medium,Light} long grass",
+      "bushes": "Bushes + Trees + Grass / Bushes, Grass, Few Trees ({dark,medium,light})"
+    }
+  },
+  "base": {
+    "dark_grass":     [90, 100, 35],
+    "medium_grass":   [117, 117, 47],
+    "light_grass":    [145, 135, 60],
+    "sand":           [210, 200, 160],
+    "light_asphalt":  [165, 160, 140],
+    "medium_asphalt": [120, 120, 120],
+    "dark_asphalt":   [100, 100, 100],
+    "dirt":           [120, 70, 20],
+    "dirt_grass":     [80, 55, 20],
+    "water":          [0, 138, 255]
+  },
+  "veg": {
+    "none":              [0, 0, 0],
+    "dense_forest":      [255, 0, 0],
+    "dense_trees_grass": [127, 0, 0],
+    "trees_grass":       [64, 0, 0],
+    "mainly_grass":      [0, 128, 0],
+    "light_long_grass":  [0, 255, 0],
+    "bushes":            [255, 0, 255]
+  },
+  "defaults": {
+    "background": "dirt_grass",
+    "_background_nota": "Lima es desierto costero: tierra en lotes vacios queda mas real que pasto."
+  }
+}

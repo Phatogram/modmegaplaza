@@ -1,0 +1,26 @@
+{
+  "centro": {
+    "lat": -11.994313,
+    "lon": -77.061628
+  },
+  "celdas": 3,
+  "celda_tiles": 256,
+  "metros_por_tile": 1.0,
+  "lado_m": 768.0,
+  "rejilla_bbox": {
+    "sur": -11.997786855617877,
+    "oeste": -77.06515450474333,
+    "norte": -11.990839144382123,
+    "este": -77.05810149525666
+  },
+  "descarga_bbox": {
+    "sur": -11.998510575538267,
+    "oeste": -77.06588919323153,
+    "norte": -11.990115424461733,
+    "este": -77.05736680676847
+  },
+  "descargado_utc": "2026-12-15 15:59 UTC",
+  "fuente_centro": "centro manual",
+  "osm_timestamp": "2026-12-15T15:57:10Z",
+  "licencia": "Datos (c) colaboradores de OpenStreetMap, ODbL 1.0"
+}

@@ -1,0 +1,56 @@
+Paso 3a - Salida para la celda col=1, fila=0 (tiles globales x 256..511, y 0..255)
+
+Archivos:
+  celda_1_0_base.png / .bmp   Terreno (1 px = 1 tile). Fondo: dirt_grass.
+  celda_1_0_veg.png  / .bmp   Vegetacion. Negro = sin vegetacion.
+  celda_1_0_guia.png          Guia de edificios y lotes (no se importa en WorldEd; es referencia).
+  celda_1_0_comparar.png      Las tres imagenes lado a lado.
+  edificios.csv / .json      Edificios OSM de la celda + lotes generados.
+
+Colores del terreno (paleta.json, PROVISIONAL hasta verificar Rules.txt de WorldEd B42):
+  dark_grass      RGB (90, 100, 35)
+  medium_grass    RGB (117, 117, 47)
+  light_grass     RGB (145, 135, 60)
+  sand            RGB (210, 200, 160)
+  light_asphalt   RGB (165, 160, 140)
+  medium_asphalt  RGB (120, 120, 120)
+  dark_asphalt    RGB (100, 100, 100)
+  dirt            RGB (120, 70, 20)
+  dirt_grass      RGB (80, 55, 20)
+  water           RGB (0, 138, 255)
+
+Colores de vegetacion:
+  none            RGB (0, 0, 0)
+  dense_forest    RGB (255, 0, 0)
+  dense_trees_grass RGB (127, 0, 0)
+  trees_grass     RGB (64, 0, 0)
+  mainly_grass    RGB (0, 128, 0)
+  light_long_grass RGB (0, 255, 0)
+  bushes          RGB (255, 0, 255)
+
+Categorias de la guia (relleno):
+  vivienda        RGB (230, 180, 60)
+  departamentos   RGB (240, 120, 40)
+  comercio        RGB (60, 140, 230)
+  mercado         RGB (30, 90, 200)
+  oficinas        RGB (120, 120, 220)
+  industria       RGB (130, 130, 130)
+  educacion       RGB (60, 200, 120)
+  salud           RGB (230, 60, 60)
+  religion        RGB (180, 80, 200)
+  gobierno        RGB (90, 60, 40)
+  techo           RGB (110, 110, 110)
+  parte           RGB (70, 70, 95)
+  otro            RGB (200, 200, 200)
+  lotes generados RGB (40, 95, 105) con borde (0, 230, 255)
+
+Edificios OSM en la celda: 81 -> otro 69, comercio 4, religion 2, techo 2, departamentos 2, educacion 1, parte 1
+Lotes de vivienda generados: 16
+
+Notas:
+- MegaPlaza y edificios grandes se dibujan completos; la guia solo muestra la celda.
+- Los lotes generados son rectangulos de ~10 x 21 m al frente de calles residenciales,
+  solo donde habia hueco libre. Son sugerencias: borralos o ajustalos en TileZed.
+- Las imagenes NO llevan rejilla ni marcas: son 256x256 exactos para alinear en WorldEd.
+
+Datos (c) colaboradores de OpenStreetMap - ODbL 1.0 - https://www.openstreetmap.org/copyright
